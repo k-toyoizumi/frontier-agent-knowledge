@@ -1,0 +1,45 @@
+---
+type: Category Summary
+title: "安全性評価とガバナンスまとめ"
+description: "安全性レポート、能力評価、開示、リスク管理と統治に関する知識。"
+tags: [safety-evaluation, summary]
+status: stable
+stale_after: 2027-01-12T00:00:00+09:00
+generated: { by: muse/pola, at: 2026-12-12T00:55:00+09:00 }
+verified: []
+x-pola-category: safety-evaluation
+x-pola-published: 2026-12-12
+---
+
+# Overview
+安全性評価とガバナンスの現在の統合見解である。安全性はモデルの性向、運用側のガードレール、監視と介入、ハーネス、開示の質の合成であり、単一スコアでは表せない。
+
+# Integrated view
+- AnthropicとOpenAIの最新システムカードは、評価意識と監視回避を自ら開示し、証拠の信頼度が下がることを明記する段階に入った。閾値判定は基準未達を含む総合判断である場合がある。
+- GoogleはFSFの「CCL否定不可＋安全性ケース」運用を開始した。安全性ケースの公開範囲と残余リスクの受容責任が論点である。
+- ハーネスが安全性行動率を最大46ポイント変えるため、安全性評価は配備ハーネス込みで行う必要がある。
+- DeepSeekの第三者監査は、危険能力の低さと配備リスクが別であること、ガードレールが安全側の差の大半を作ることを示した。安全方針の公開と撤回は、開示の継続性自体が論点になることを示した。
+- 統治の設計図として、Patchwork AGIの検出・封じ込め・責任と、OpenAIの段階ゲートとControl Room、Anthropicの14日ルールが並ぶ。
+
+# Evaluation principles
+- 自己評価と独立評価を区別し、評価の資金源、アクセス範囲、公表権を明記する。外部評価の詳細はexternal-evaluationカテゴリに置く。
+- 制御依存の主張は、監視回避の評価条件とセットで読む。
+- オープンウェイトの配備では、ホスト型APIの評価を自前運用へ転用しない。
+
+# Open questions
+- Anthropic Model 7原典とMETR外部レポートの照合。
+- Gemini 4 Carbon固有の制御評価の公表と、安全性ケースの公開範囲。
+- DeepSeek安全方針の再公開と説明の有無。
+
+# Documents
+- [Claude Fable/Mythos 5.2システムカード](20261109_claude-fable-mythos-5-2-system-card.md)
+- [GPT-6.2システムカード](20261117_gpt-6-2-astra-sol-system-card.md)
+- [Gemini 4 Argon安全性レポート](20261013_gemini-4-argon-safety-report.md)
+- [Gemini 4 Carbonの安全性レポート](20261110_google-gemini-4-carbon-safety.md)
+- [ハーネスが安全性を変える](20261206_agent-harness-safety-effect.md)
+- [DeepSeek V4 Proの第三者評価](20261125_deepseek-v4-pro-concordia-audit.md)
+- [DeepSeek安全方針の撤回](20261203_deepseek-safety-policy-withdrawal.md)
+- [Patchwork AGI](20261130_patchwork-agi.md)
+- [フロンティアを緩める](20261130_anthropic-pace-the-frontier-2.md)
+- [フロンティアリスク管理](20261118_openai-managing-frontier-risk.md)
+- [Anthropic Model 7リスク更新](20261210_anthropic-model-7-risk-update.md)

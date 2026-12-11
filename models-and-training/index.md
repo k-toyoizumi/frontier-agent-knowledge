@@ -1,0 +1,32 @@
+# モデルと学習
+
+アーキテクチャ、MoE、長文脈、事後学習、推論など、モデル技術そのものに関する知識。
+
+## Documents
+
+- [summary](summary.md)
+- [20260727_kimi-k3-technical-report](20260727_kimi-k3-technical-report.md)
+- [20261012_muse-wonder](20261012_muse-wonder.md)
+- [20261015_muse-spark-open](20261015_muse-spark-open.md)
+- [20261017_deepseek-v4-1-flash-1017](20261017_deepseek-v4-1-flash-1017.md)
+- [20261019_muse-glimmer-30b](20261019_muse-glimmer-30b.md)
+- [20261020_self-credit-agentic-rl](20261020_self-credit-agentic-rl.md)
+- [20261104_kimi-k3-1-pro](20261104_kimi-k3-1-pro.md)
+- [20261110_gemini-4-carbon-model-card](20261110_gemini-4-carbon-model-card.md)
+- [20261112_gemini-4-hydrogen](20261112_gemini-4-hydrogen.md)
+- [20261112_unbundling-vision-encoding](20261112_unbundling-vision-encoding.md)
+- [20261116_qwen4-max](20261116_qwen4-max.md)
+- [20261118_gemini-4-neon](20261118_gemini-4-neon.md)
+- [20261123_gpt-6-2-in-chatgpt](20261123_gpt-6-2-in-chatgpt.md)
+- [20261125_deepseek-v4-technical-paper](20261125_deepseek-v4-technical-paper.md)
+- [20261129_mobilellm-r2](20261129_mobilellm-r2.md)
+- [20261201_cellgemma](20261201_cellgemma.md)
+- [20261202_gemini-4-audio](20261202_gemini-4-audio.md)
+- [20261204_qwen4-35b-a3b](20261204_qwen4-35b-a3b.md)
+- [20261208_muse-ember-1-1](20261208_muse-ember-1-1.md)
+
+## Reading order
+
+1. `summary.md` で統合見解を読む。
+2. 根拠が必要な場合は日付付き文書（`yyyymmdd_` 形式）へたどる。
+3. `status: deprecated` や `stale_after` 経過の文書は現在の根拠にしない。

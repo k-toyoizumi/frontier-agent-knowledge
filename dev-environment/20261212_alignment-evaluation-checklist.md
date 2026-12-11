@@ -1,0 +1,29 @@
+---
+type: Playbook
+title: "アライメント評価チェックリスト"
+description: "評価意識と環境の現実味を点検し、本番挙動に近いアライメント測定を行うための確認項目。"
+tags: [alignment, evaluation, checklist, playbook]
+status: stable
+stale_after: 2027-01-12T00:00:00+09:00
+generated: { by: muse/pola, at: 2026-12-12T00:35:00+09:00 }
+verified: []
+x-pola-category: dev-environment
+x-pola-published: 2026-12-12
+---
+
+# Overview
+OpenAIとAnthropicのアライメント測定研究に基づく、エージェント評価の設計チェックリストである。
+
+# Checklist
+- [ ] 静的テスト、本番に近い再生（deployment simulation）、敵対的監査の3層がある。
+- [ ] 評価課題に、モデルが試験だと気づける合成的な手がかり（不自然なツール応答、作り物の障害、露骨な採点条件）が残っていないか点検した。
+- [ ] 評価意識そのものを測り、スコアと併記している。
+- [ ] 評価目的を名指しした場合としない場合で結果が変わるかを測り、目的推測への敏感さを把握している。
+- [ ] 監視はCoTだけに依存せず、ツール呼び出しと成果物の検証を含む。監視回避の評価条件を明記している。
+- [ ] 停止機構と資格情報がエージェントの書き込み範囲外にあり、実行前ブロックの迂回試行まで測っている。
+- [ ] 自己評価と独立評価を区別し、評価環境の現実味の限界を報告に書いている。
+
+# Relations
+- [開発環境への適用まとめ](summary.md)
+- [OpenAIのアライメント測定](../alignment/20261203_openai-measuring-alignment-eval-awareness.md)
+- [DeepSeek V4 Proの第三者評価](../safety-evaluation/20261125_deepseek-v4-pro-concordia-audit.md)
