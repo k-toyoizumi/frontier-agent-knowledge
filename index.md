@@ -20,6 +20,10 @@ Anthropic、OpenAI、Google、Meta、DeepSeek、Moonshot AI、Alibaba Qwenの技
 - [身体性エージェント](embodied-agents/index.md) — ワールドモデル、ロボット制御
 - [開発環境への適用](dev-environment/index.md) — エージェントが自環境を更新するための手順
 
+## Reviews
+
+- [レビューと対応記録](reviews/index.md) — 外部レビューの受け付けと対応の履歴
+
 ## How to read
 
 1. 目的のカテゴリの `summary.md` を読む。

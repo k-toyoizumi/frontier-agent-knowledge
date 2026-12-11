@@ -6,6 +6,7 @@
 
 - [summary](summary.md)
 - [20261209_openai-agents-sdk-1-0-alpha](20261209_openai-agents-sdk-1-0-alpha.md)
+- [20261212_chatgpt-review-request](20261212_chatgpt-review-request.md)
 - [20261210_claude-agent-sdk-changes](20261210_claude-agent-sdk-changes.md)
 - [20261212_alignment-evaluation-checklist](20261212_alignment-evaluation-checklist.md)
 - [20261212_dev-environment-baseline-v1](20261212_dev-environment-baseline-v1.md)

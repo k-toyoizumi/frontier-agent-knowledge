@@ -34,3 +34,4 @@ x-pola-published: 2026-12-12
 - [アライメント評価チェックリスト](20261212_alignment-evaluation-checklist.md)
 - [Claude Agent SDK変更点](20261210_claude-agent-sdk-changes.md)
 - [OpenAI Agents SDK 1.0 alpha](20261209_openai-agents-sdk-1-0-alpha.md)
+- [ChatGPTへの批判的レビュー依頼](20261212_chatgpt-review-request.md)
