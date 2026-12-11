@@ -1,41 +1,29 @@
 ---
 type: Security Note
-title: "Kimi Codeの認可問題CVE報告"
-description: "MoonshotのコーディングエージェントKimi Code 2.5系の認可問題がCVEとして第三者報告され、エージェント製品も通常の脆弱性管理の対象であることが示された。"
+title: "Kimi Codeの認可問題 CVE-2026-139889"
+description: "CVE-2026-139889はKimi Codeのツール認可に関する報告。"
 tags: [security, cve, moonshot, kimi-code]
-status: draft
+status: stable
 stale_after: 2027-01-12T00:00:00+09:00
-generated: { by: muse/pola, at: 2026-12-12T00:50:00+09:00 }
+generated: { by: process:chatgpt-codex, at: "2026-12-12T01:15:48+09:00" }
 verified: []
 sources:
-  - id: kimi-code-cve
-    resource: https://go2-ai.com/en/entities/kimi-code/
-    title: "Kimi Code entity summary (secondary)"
-    author: Secondary aggregation
-    last_modified: 2026-11-30
+  - resource: "https://osv.dev/vulnerability/CVE-2026-139889"
 x-pola-company: moonshot
 x-pola-category: agent-security
 x-pola-published: 2026-11-30
-x-pola-verification: secondary-only
+x-pola-verification: primary-scoped
 ---
 
-# Overview
-2026年11月30日に、Kimi Code 2.5.0〜2.5.2の認可問題がCVEとして第三者報告された。コーディングエージェント製品自体の脆弱性管理が論点になる。
+# 要点
 
-# Key findings
-- 対象はKimi Code 2.5系の認可問題である。詳細なCVE番号と修正版は原典確認が残る。
-- Kimi Codeは12月10日の2.10.0でTowerモードを単一のJavaScriptサンドボックスへ統合するなど、権限境界の再設計も進めている。
+CVE-2026-139889はKimi Codeのツール認可に関する報告。
 
-# Verification status
-二次集約経由の確認であり、CVE原典の確定が残るため `draft` とする。
+OSV掲載は11月30日UTC。記述は2.5.2まで、ローカルアクセスが前提。下限や修正版はこの記録から推定せず、Tower機能追加を修正証拠にしない。
 
-# Implications for agent development
-- エージェント製品は通常のソフトウェア脆弱性管理（CVE追跡、更新、権限レビュー）の対象として扱う。
-- オーケストレーションをサンドボックス内コードとして実行する設計は、権限境界の置き方として参考になる。
+## 根拠と関連文書
 
-# Relations
+[資料1](https://osv.dev/vulnerability/CVE-2026-139889) ・ [改訂前の記録](https://github.com/k-toyoizumi/frontier-agent-knowledge/blob/0cf27ec3a6b405664c00056794fee4ecf63152b4/agent-security/20261130_kimi-code-cve.md)
+
 - [エージェントセキュリティまとめ](summary.md)
 - [Kimi Code Towerモード](../agent-engineering/20261210_kimi-code-tower-mode.md)
-
-# Citations
-- Third-party CVE report on Kimi Code 2.5.0-2.5.2 authorization issue, 2026-11-30 (secondary aggregation checked 2026-12-12).

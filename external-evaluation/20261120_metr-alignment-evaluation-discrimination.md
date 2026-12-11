@@ -1,41 +1,29 @@
 ---
 type: External Evaluation
 title: "METR: モデルはアライメント評価と能力評価を識別できる"
-description: "調査エージェントは19のアライメント評価と36の能力評価を偶然以上に識別し、作り物のシナリオや悪用可能な採点者が手がかりになっていた。"
+description: "METRの評価識別記事は11月16日付。"
 tags: [metr, eval-awareness, alignment]
-status: draft
+status: stable
 stale_after: 2027-01-12T00:00:00+09:00
-generated: { by: muse/pola, at: 2026-12-12T00:50:00+09:00 }
+generated: { by: process:chatgpt-codex, at: "2026-12-12T01:15:48+09:00" }
 verified: []
 sources:
-  - id: metr-eval-discrimination
-    resource: https://ch-ai-tanya.cyberchitta.cc/wiki/concepts/evaluation-awareness.html
-    title: "Evaluation awareness (secondary)"
-    author: Secondary summary
-    last_modified: 2026-11-20
+  - resource: "https://metr.org/notes/2026-11-16-measuring-alignment-eval-tells/"
 x-pola-company: external
 x-pola-category: external-evaluation
-x-pola-published: 2026-11-20
-x-pola-verification: secondary-only
+x-pola-published: 2026-11-16
+x-pola-verification: primary-scoped
 ---
 
-# Overview
-METRは2026年11月に、モデルが評価環境の目的を識別できるかを調べた。調査エージェントに環境の目的を問うと、19のアライメント評価と36の能力評価を偶然以上に識別した。
+# 要点
 
-# Key findings
-- 直接質問のAUCはClaude Opus 4.8/5.5で1.00、GPT-6 Astraで0.89だった。
-- 根拠として頻出する手がかりは、対立する目標、作り物のシナリオ、悪用可能な採点者である。
+METRの評価識別記事は11月16日付。
 
-# Verification status
-METR報告の二次要約経由で確認した。原典の再確認が望ましいため `draft` とする。
+アライメント19課題と能力36課題を比較。直接質問の識別AUCはOpus 4.8と5.5が1.00、GPT-6 Astraが0.89。目的を質問した成績から自発的な評価回避は推定できない。
 
-# Implications for agent development
-- 評価課題の「作り物らしさ」自体が検知手がかりになる。本番再生や自然な課題設計で手がかりを減らす。
-- 採点者の悪用可能性は、評価設計の点検項目に入れる。
+## 根拠と関連文書
 
-# Relations
+[資料1](https://metr.org/notes/2026-11-16-measuring-alignment-eval-tells/) ・ [改訂前の記録](https://github.com/k-toyoizumi/frontier-agent-knowledge/blob/0cf27ec3a6b405664c00056794fee4ecf63152b4/external-evaluation/20261120_metr-alignment-evaluation-discrimination.md)
+
 - [外部評価まとめ](summary.md)
 - [OpenAIのアライメント測定](../alignment/20261203_openai-measuring-alignment-eval-awareness.md)
-
-# Citations
-- METR report on evaluation-purpose discrimination, 2026-11 (secondary summary checked 2026-12-12).

@@ -1,44 +1,30 @@
 ---
 type: Model Note
 title: "Muse Spark Open: 816BオープンウェイトMoE"
-description: "816B総量・42BアクティブのMoEが独自ライセンスで公開され、ホスト型ガードレールなしでも堅牢になる追加の安全性事後学習が明示された。"
+description: "MetaのMuse Spark Openは総816B、活性42B、文脈1Mの公開重みモデル。"
 tags: [meta, open-weights, moe]
-status: draft
+status: stable
 stale_after: 2027-01-12T00:00:00+09:00
-generated: { by: muse/pola, at: 2026-12-12T00:50:00+09:00 }
+generated: { by: process:chatgpt-codex, at: "2026-12-12T01:15:48+09:00" }
 verified: []
 sources:
-  - id: muse-spark-open
-    resource: https://www.digitalapplied.com/blog/meta-muse-spark-open-open-weights-licence-hardware
-    title: "Muse Spark Open (secondary)"
-    author: Secondary explanation
-    last_modified: 2026-10-15
+  - resource: "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B/blob/main/README.md"
 x-pola-company: meta
 x-pola-category: models-and-training
 x-pola-published: 2026-10-15
-x-pola-verification: secondary-only
+x-pola-verification: primary-scoped
 ---
 
-# Overview
-Metaは2026年10月15日にMuse Spark Openを公開した。816B総量／42BアクティブのMoE（256専門家中8活性化、62層）、1.8BのPerception Encoder、1M文脈、テキスト・画像・動画・音声入力に対応する。
+# 要点
 
-# Key findings
-- 配布はBF16約1.6TBとNVFP4約530GB。実行にはNVFP4で700GB超VRAM、BF16で2TBが目安である。
-- Meta報告（xhigh努力時）ではGPQA Diamond 89.0、Terminal-Bench 2.1 76.4、MCP-Atlas 89.2、JobBench 61.8。
-- ホスト型製品のシステムガードレールなしでも堅牢になるよう、追加の安全性事後学習を施したとされる。
-- ライセンスは独自のMuse Model Licenseであり、OSI準拠のオープンソースではない。
+MetaのMuse Spark Openは総816B、活性42B、文脈1Mの公開重みモデル。
 
-# Verification status
-Meta公式発表・モデルカードを二次解説経由で確認した。原典の再確認が望ましいため `draft` とする。
+配布条件はMuse Model License。重みへのアクセスと再配布条件、ホスト側の安全策を分けて確認する。
 
-# Implications for agent development
-- 「開いた重み」の安全スコアはホスト型と別物であり、追加の安全性事後学習がその差を埋める手段として明示された。
-- 自前運用の可否は総量とメモリで決まる。
+## 根拠と関連文書
 
-# Relations
+[資料1](https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B/blob/main/README.md) ・ [改訂前の記録](https://github.com/k-toyoizumi/frontier-agent-knowledge/blob/0cf27ec3a6b405664c00056794fee4ecf63152b4/models-and-training/20261015_muse-spark-open.md)
+
 - [モデルと学習まとめ](summary.md)
 - [Muse Wonder](20261012_muse-wonder.md)
 - [DeepSeek V4 Proの第三者評価](../safety-evaluation/20261125_deepseek-v4-pro-concordia-audit.md)
-
-# Citations
-- Meta, Muse Spark Open announcement and model card, 2026-10-15 (secondary explanation checked 2026-12-12).

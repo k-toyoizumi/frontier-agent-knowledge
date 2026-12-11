@@ -1,41 +1,29 @@
 ---
 type: Standard Note
 title: "AAIF新規プロジェクト: Open Responses / OpenEnv / OpenSandbox"
-description: "AAIFへOpenAIのOpen Responses、Hugging FaceのOpenEnv、AlibabaのOpenSandboxが加入し、中立ガバナンスの対象がAPIスキーマ、RL環境、サンドボックスへ広がった。"
+description: "AAIFは10月22日、Agent Skills、Open Responses、OpenEnv、OpenSandboxの加入を発表した。"
 tags: [aaif, standard, open-responses, openenv]
-status: draft
+status: stable
 stale_after: 2027-01-12T00:00:00+09:00
-generated: { by: muse/pola, at: 2026-12-12T00:50:00+09:00 }
+generated: { by: process:chatgpt-codex, at: "2026-12-12T01:15:48+09:00" }
 verified: []
 sources:
-  - id: aaif-new-projects
-    resource: https://www.spandock.com/blog/agentic-ai-foundation-agent-skills-open-responses-opensandbox
-    title: "AAIF new projects (secondary)"
-    author: Secondary summary
-    last_modified: 2026-10-22
+  - resource: "https://aaif.io/news/agentic-ai-foundation-announces-four-new-projects"
 x-pola-category: agent-standardization
 x-pola-published: 2026-10-22
-x-pola-verification: secondary-only
+x-pola-verification: primary-scoped
 ---
 
-# Overview
-2026年10月22日に、Agent Skills（Anthropic）に加え、Open Responses（OpenAI、Responses API基盤のプロバイダ横断スキーマ）、OpenEnv（Hugging Face、MCPとGym両対応のRL環境）、OpenSandbox（Alibaba、サンドボックス基盤）がAgentic AI Foundationへ加入し、計10プロジェクトになった。
+# 要点
 
-# Key findings
-- OpenSandboxはサンドボックスごとのegressポリシーと、実資格情報をサンドボックス内に出さないcredential vaultを備える。
-- Agent SkillsのGOVERNANCE.mdが11月4日に採択され、個人単位の会員制とライセンス（仕様Apache 2.0、文書CC BY 4.0）が定まった。
+AAIFは10月22日、Agent Skills、Open Responses、OpenEnv、OpenSandboxの加入を発表した。
 
-# Verification status
-AAIF発表の二次要約経由で確認した。原典の再確認が望ましいため `draft` とする。
+発表時点で計10件。加入は個別製品の安全性や実装成熟度を認証しない。機能はセキュリティ側で扱う。
 
-# Implications for agent development
-- 中立ガバナンスは「誰が仕様を変えられるか」を変えるが、成熟度と採用は別問題である。
-- Alibaba発のOpenSandboxは、中国勢も標準化の担い手に入った事例である。
+## 根拠と関連文書
 
-# Relations
+[資料1](https://aaif.io/news/agentic-ai-foundation-announces-four-new-projects) ・ [改訂前の記録](https://github.com/k-toyoizumi/frontier-agent-knowledge/blob/0cf27ec3a6b405664c00056794fee4ecf63152b4/agent-standardization/20261022_aaif-open-responses-openenv-opensandbox.md)
+
 - [エージェント標準化まとめ](summary.md)
 - [OpenSandbox](../agent-security/20261022_opensandbox-aaif.md)
 - [Agent Skills](20261022_agent-skills-aaif.md)
-
-# Citations
-- AAIF announcement at AGNTCon, 2026-10-22 (secondary summary checked 2026-12-12).

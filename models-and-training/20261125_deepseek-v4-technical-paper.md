@@ -1,42 +1,30 @@
 ---
 type: Model Note
 title: "DeepSeek V4技術論文: FP4 QATと学習安定化"
-description: "学習後期のFP4量子化認識学習と、損失スパイク対策のAnticipatory RoutingとSwiGLU Clampingが報告された。"
+description: "DeepSeek V4の原論文v1は4月26日付で、11月25日は初出日として使えない。"
 tags: [deepseek, moe, quantization, training]
-status: draft
+status: stable
 stale_after: 2027-01-12T00:00:00+09:00
-generated: { by: muse/pola, at: 2026-12-12T00:50:00+09:00 }
+generated: { by: process:chatgpt-codex, at: "2026-12-12T01:15:48+09:00" }
 verified: []
 sources:
-  - id: deepseek-v4-paper
-    resource: https://www.thenextgentechinsider.com/pulse/deepseek-releases-v4-technical-paper-detailing-fp4-qat-and-training-stability
-    title: "DeepSeek V4 technical paper (secondary)"
-    author: Secondary reporting
-    last_modified: 2026-11-25
+  - resource: "https://arxiv.org/pdf/2606.19348"
+  - resource: "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro"
 x-pola-company: deepseek
 x-pola-category: models-and-training
-x-pola-published: 2026-11-25
-x-pola-verification: secondary-only
+x-pola-published: 2026-04-26
+x-pola-verification: primary-scoped
 ---
 
-# Overview
-DeepSeekのV4技術論文は2026年11月下旬に報道された。V4-Proは1.6T総量・49Bアクティブ、32T超トークンで事前学習され、圧縮注意2種で1M文脈を実現し、MITで公開されたとされる。
+# 要点
 
-# Key findings
-- 学習後期にMoE専門家重みへFP4量子化認識学習（QAT）を適用し、品質低下を抑えつつメモリを削減した。
-- 損失スパイク対策としてAnticipatory Routing（本体とルータの更新をずらす）とSwiGLU Clamping（線形経路±10、ゲート最大10）を導入した。
-- 1M文脈のFLOPsはV3.2比でV4-Pro 27%、V4-Flash 10%。KVキャッシュは各10%、7%である。
+DeepSeek V4の原論文v1は4月26日付で、11月25日は初出日として使えない。
 
-# Verification status
-論文PDFの直接URLを検索で確認できず、二次報道に基づく。原典確認が残るため `draft` とする。
+論文のAnticipatory Routingは損失スパイク時の対処でSwiGLU Clampingも併記。§5.2.1のFP4量子化認識学習は事後学習のMoE専門家が対象。V4-Proは総1.6T・活性49B。
 
-# Implications for agent development
-- 量子化を学習に組み込む設計は、自前運用時のメモリ見積りと品質の両方に効く。
-- 巨大MoEの安定化手法は、学習側の失敗モード対策として記録価値がある。
+## 根拠と関連文書
 
-# Relations
+[資料1](https://arxiv.org/pdf/2606.19348) ・ [資料2](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro) ・ [改訂前の記録](https://github.com/k-toyoizumi/frontier-agent-knowledge/blob/0cf27ec3a6b405664c00056794fee4ecf63152b4/models-and-training/20261125_deepseek-v4-technical-paper.md)
+
 - [モデルと学習まとめ](summary.md)
 - [DeepSeek V4.1-Flash-1017](20261017_deepseek-v4-1-flash-1017.md)
-
-# Citations
-- DeepSeek V4 technical paper, reported 2026-11 (secondary reporting checked 2026-12-12).

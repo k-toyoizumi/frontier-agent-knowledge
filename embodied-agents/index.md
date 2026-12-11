@@ -4,9 +4,9 @@
 
 ## Documents
 
-- [summary](summary.md)
+- [統合まとめ](summary.md) — 目的と現時点の判断
 - [20261027_genie-4-world-model](20261027_genie-4-world-model.md)
-- [20261110_gemini-robotics-2-5](20261110_gemini-robotics-2-5.md)
+- [Gemini Robotics 2.5の工場実証と安全評価](20261110_gemini-robotics-2-5.md) — GoogleはGemini Robotics 2.5の部品ピッキングと梱包の実証で成功率96%と報告した。
 
 ## Reading order
 

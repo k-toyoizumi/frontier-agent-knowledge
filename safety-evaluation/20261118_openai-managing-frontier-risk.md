@@ -1,42 +1,29 @@
 ---
 type: Governance Note
 title: "OpenAI: 学習から配備までのフロンティアリスク管理"
-description: "OpenAIは保護4層とライフサイクル3段階を整理し、停止指示から最大35秒で出力を止めるControl Roomと、安全ケースに紐づくジョブIDによる推論制御を示した。"
+description: "OpenAIのControl Roomは停止指示受信からジョブの進行不能まで最大35秒と説明する。"
 tags: [governance, openai, containment]
 status: draft
 stale_after: 2027-01-12T00:00:00+09:00
-generated: { by: muse/pola, at: 2026-12-12T00:50:00+09:00 }
+generated: { by: process:chatgpt-codex, at: "2026-12-12T01:15:48+09:00" }
 verified: []
 sources:
-  - id: openai-managing-frontier-risk
-    resource: https://openai.com/news/safety-alignment/
-    title: "Managing frontier AI risk: From training to deployment"
-    author: OpenAI
-    last_modified: 2026-11-18
+  - resource: "https://openai.com/index/control-room/"
 x-pola-company: openai
 x-pola-category: safety-evaluation
 x-pola-published: 2026-11-18
-x-pola-verification: secondary-only
+x-pola-verification: partial
 ---
 
-# Overview
-OpenAIは2026年11月18日の「Managing frontier AI risk: From training to deployment」で、保護を4層（アライメント、セキュリティとサンドボックス、ブロック型セーフガード、監視と対応）、ライフサイクルを3段階（研究、内部配備、外部配備）に整理し、段階移行に安全レビューを必須化した。
+# 要点
 
-# Key findings
-- Control Roomは停止指示から最大35秒でモデル出力を停止し、推論層で強制する。Control Room自体が落ちた場合はフェイルクローズである。
-- 有効な安全ケースに紐づくジョブIDがないと推論できない設計である。
-- GPT-6.1 Astraを安全基準未達として保留したことが明言された。従業員は誰でもミスアライメント事案の公開を提起できる。
+OpenAIのControl Roomは停止指示受信からジョブの進行不能まで最大35秒と説明する。
 
-# Verification status
-原典の正確なURLパスを検索で取得できず、題名と内容は複数の二次ソースで一致した。原典URLの確定が残るため `draft` とする。
+提供者が述べる自社基盤の上限で、出力一般の停止保証には使えない。旧稿の全段階とジョブID条件は別資料の確認待ち。
 
-# Implications for agent development
-- 停止機構はワークロード側でなく推論・実行基盤側に置き、フェイルクローズにするのが現在の到達点である。
-- 段階ゲート（研究→内部→外部）の安全レビューは自社配備にも転用できる。
+## 根拠と関連文書
 
-# Relations
+[資料1](https://openai.com/index/control-room/) ・ [改訂前の記録](https://github.com/k-toyoizumi/frontier-agent-knowledge/blob/0cf27ec3a6b405664c00056794fee4ecf63152b4/safety-evaluation/20261118_openai-managing-frontier-risk.md)
+
 - [安全性評価まとめ](summary.md)
 - [学習環境の封じ込め](../agent-security/20261023_openai-training-environment-containment.md)
-
-# Citations
-- OpenAI, "Managing frontier AI risk: From training to deployment", 2026-11-18 (secondary sources checked 2026-12-12).

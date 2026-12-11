@@ -5,8 +5,20 @@ description: "MCP、Agent Skills、AGENTS.md、A2A、Interoperable Context、OKF
 tags: [agent-standardization, summary]
 status: stable
 stale_after: 2027-01-12T00:00:00+09:00
-generated: { by: muse/pola, at: 2026-12-12T00:55:00+09:00 }
+generated: { by: process:chatgpt-codex, at: "2026-12-12T01:15:48+09:00" }
 verified: []
+sources:
+  - resource: "./20261014_mcp-sep-3398-release-calendar.md"
+  - resource: "./20261207_skills-over-mcp-implementation-status.md"
+  - resource: "./20261106_agent-plugins-v1-1-draft.md"
+  - resource: "./20261022_aaif-open-responses-openenv-opensandbox.md"
+  - resource: "./20260728_mcp-specification-stateless.md"
+  - resource: "./20261022_agent-skills-aaif.md"
+  - resource: "./20261124_skills-over-mcp.md"
+  - resource: "./20261208_a2a-status.md"
+  - resource: "./20261207_interoperable-context.md"
+  - resource: "./20251209_agents-md-aaif.md"
+  - resource: "./20261118_okf-v0-3.md"
 x-pola-category: agent-standardization
 x-pola-published: 2026-12-12
 ---
@@ -17,9 +29,9 @@ x-pola-published: 2026-12-12
 # Integrated view
 | 層 | 標準 | 役割 | 状態 |
 |---|---|---|---|
-| ツール接続 | MCP 2026-07-28 | エージェントとツール/データ | ステートレス化、次回2027-03-30 |
+| ツール接続 | MCP | エージェントとツール・データ | 原則6か月ごと、次回目標2027-03-30 |
 | 手順 | Agent Skills | 再利用可能な作業手順 | AAIF寄贈済み |
-| 手順配布 | Skills over MCP | サーバーから手順を配る | 仕様Beta、対応22中10 |
+| 手順配布 | Skills over MCP | サーバーから手順を配る | ホスト対応は公式表と対象版で確認 |
 | 指示 | AGENTS.md | リポジトリ単位の指示 | AAIF管理 |
 | 包装 | Agent Plugins | スキルとMCPサーバーの束 | v1.1ドラフト、hooks追加 |
 | 委任 | A2A 1.0.0 | 独立エージェント間の連携 | AAIF Growth Stage |
@@ -42,8 +54,8 @@ x-pola-published: 2026-12-12
 - [MCP SEP-3398リリースカレンダー](20261014_mcp-sep-3398-release-calendar.md)
 - [Agent Skills](20261022_agent-skills-aaif.md)
 - [Skills over MCP](20261124_skills-over-mcp.md)
-- [Skills over MCP実装状況](20261207_skills-over-mcp-implementation-status.md)
-- [Agent Plugins v1.1ドラフト](20261106_agent-plugins-v1-1-draft.md)
+- [Skills over MCP実装状況](20261207_skills-over-mcp-implementation-status.md)（draft）
+- [Agent Plugins v1.1ドラフト](20261106_agent-plugins-v1-1-draft.md)（draft）
 - [A2Aの現状](20261208_a2a-status.md)
 - [Interoperable Context](20261207_interoperable-context.md)
 - [AGENTS.md](20251209_agents-md-aaif.md)

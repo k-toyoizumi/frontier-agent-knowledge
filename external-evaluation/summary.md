@@ -5,8 +5,17 @@ description: "METR、Apollo Research、UK AISI、Concordia AIなど、第三者�
 tags: [external-evaluation, summary]
 status: stable
 stale_after: 2027-01-12T00:00:00+09:00
-generated: { by: muse/pola, at: 2026-12-12T00:55:00+09:00 }
+generated: { by: process:chatgpt-codex, at: "2026-12-12T01:15:48+09:00" }
 verified: []
+sources:
+  - resource: "./20261120_metr-alignment-evaluation-discrimination.md"
+  - resource: "./20261116_openai-embedded-assessments.md"
+  - resource: "./20261201_aisi-zero-energy-cyber-range.md"
+  - resource: "./20261208_aisi-kimi-k3-1-pro-vs-mythos-5.md"
+  - resource: "./20261212_aisi-monitorability-decline.md"
+  - resource: "./20261208_apollo-rare-severe-incidents.md"
+  - resource: "./20261209_apollo-scheming-assessments.md"
+  - resource: "./20261120_metr-q4-2026-capability-update.md"
 x-pola-category: external-evaluation
 x-pola-published: 2026-12-12
 ---
@@ -15,10 +24,10 @@ x-pola-published: 2026-12-12
 外部評価の現在の統合見解である。METR、Apollo Research、UK AISI、Concordia AIなどの第三者評価は、企業の自己申告と突き合わせるための証拠であり、アクセス範囲と公表権の条件で独立性が変わる。
 
 # Integrated view
-- METRは50%時間地平線の倍加を約3.6か月と推定し、「検証コスト」を能力評価の中心論点に置いた。モデルがアライメント評価と能力評価を識別できることも示した。
-- UK AISIは、硬化ネットワークの自律攻略、オープン重みの能力遅れ約4.5か月、監視可能性の低下を報告した。攻撃コストの低下と監視の弱体化が同時に進んでいる。
-- Apollo Researchは、危害が稀な重篤事象に支配されることと、否定結果が「しない」と「検出できなかった」を区別できないことを示した。
-- OpenAIのembedded assessmentsは、外部専門家への深いアクセスと引き換えに情報留保と公表証拠の制限を持つ。AnthropicのMETRアクセス条件（拒否権なし公表権）と対照的である。
+- METRの時間地平線は特定の課題集合で50%の成功確率に対応する指標。検証費用は実務上の別軸であり、評価識別は測定環境の手がかりを点検する材料になる。
+- 英国AISIのZero Energyは配備時のサイバー安全策を外した試験。KimiとMythos 5の約4.5か月差はモデル公開間隔で、特定のレンジの結果に基づく。
+- Apollo Researchの社内標本で、推計ミス費用は一部セッションに集中した。一般化は未確定で、陰性評価は陽性対照付きで読む。
+- OpenAIは外部評価者の公表独立性と機密情報の編集権の留保を明記した。アクセスの深さと公表条件は別の軸で比較する。
 
 # How to read external evaluations
 - 資金源、アクセス範囲、公表権、対象モデルの版と安全策の有無を確認する。

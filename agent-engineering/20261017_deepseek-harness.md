@@ -1,41 +1,30 @@
 ---
 type: Engineering Note
 title: "DeepSeek Harness: 全てプラグインのエージェント基盤"
-description: "DeepSeek公式のエージェントフレームワークはモデルアダプタからループまで全てプラグインとし、モデルとハーネスの垂直統合を進めている。"
+description: "DeepSeek Harnessはプラグイン型の公開基盤。"
 tags: [deepseek, harness, agent-engineering]
-status: draft
+status: stable
 stale_after: 2027-01-12T00:00:00+09:00
-generated: { by: muse/pola, at: 2026-12-12T00:50:00+09:00 }
+generated: { by: process:chatgpt-codex, at: "2026-12-12T01:15:48+09:00" }
 verified: []
 sources:
-  - id: deepseek-harness
-    resource: https://origotech.dev/articles/deepseek-v4-1-flash-technical-deep-dive-kv-cache/
-    title: "DeepSeek V4.1 Flash technical deep dive (secondary)"
-    author: Secondary summary
-    last_modified: 2026-10-17
+  - resource: "https://github.com/deepseek-ai/DeepSeek-Harness"
+  - resource: "https://api-docs.deepseek.com/news/news261017/"
 x-pola-company: deepseek
 x-pola-category: agent-engineering
 x-pola-published: 2026-10-17
-x-pola-verification: secondary-only
+x-pola-verification: primary-scoped
 ---
 
-# Overview
-DeepSeek Harnessは、DeepSeek公式のエージェントフレームワーク（GitHub: deepseek-ai/deepseek-harness、MIT）である。V4.1-Flash-1017ではHarness 0.2.1-rc.1以降が推奨され、Harnessに合わせた調整が明記された。
+# 要点
 
-# Key findings
-- モデルアダプタ、ツール、ログ、エージェントループまで全てプラグインという設計で、Webインターフェースを持つ。
-- V4.1-Flashの技術核はグローバルKVキャッシュ890バイト/トークンで、V4-Flashの約1/4である。複数エージェント条件ではProgramBench Almost@1が単独20.39%から8時間で30.04%へ上がった。
+DeepSeek Harnessはプラグイン型の公開基盤。
 
-# Verification status
-公開日の正確な特定と一次資料の直接確認が残るため `draft` とする。
+V4.1-Flash-1017の公式案内は0.2.1-rc.1以降を推奨。モデル単独の性能向上と区別し、実験では双方の版を固定する。
 
-# Implications for agent development
-- モデルとハーネスを同梱で調整する垂直統合が中国勢でも進んでいる。
-- プラグイン化されたループは、統治（予算・台帳・承認）を差し込む場所として参考になる。
+## 根拠と関連文書
 
-# Relations
+[資料1](https://github.com/deepseek-ai/DeepSeek-Harness) ・ [資料2](https://api-docs.deepseek.com/news/news261017/) ・ [改訂前の記録](https://github.com/k-toyoizumi/frontier-agent-knowledge/blob/0cf27ec3a6b405664c00056794fee4ecf63152b4/agent-engineering/20261017_deepseek-harness.md)
+
 - [エージェント工学まとめ](summary.md)
 - [DeepSeek V4.1-Flash-1017](../models-and-training/20261017_deepseek-v4-1-flash-1017.md)
-
-# Citations
-- DeepSeek Harness (GitHub: deepseek-ai/deepseek-harness), 2026-10 (secondary summary checked 2026-12-12).

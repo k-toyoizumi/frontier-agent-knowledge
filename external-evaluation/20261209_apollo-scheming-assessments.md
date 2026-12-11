@@ -1,42 +1,30 @@
 ---
 type: External Evaluation
 title: "Apollo Research: scheming評価の枠組み"
-description: "Apolloは評価を学習実行・評価自体・監視の3部の審査に分け、否定結果は「しない」と「検出できなかった」を区別できないと明記した。"
+description: "Apolloの枠組みは主要3部と方法評価・事案調査を合わせた5要素。"
 tags: [apollo, scheming, external-evaluation]
-status: draft
+status: stable
 stale_after: 2027-01-12T00:00:00+09:00
-generated: { by: muse/pola, at: 2026-12-12T00:50:00+09:00 }
+generated: { by: process:chatgpt-codex, at: "2026-12-12T01:15:48+09:00" }
 verified: []
 sources:
-  - id: apollo-scheming-assessments
-    resource: https://newruntime.com/posts/scheming-assessments-apollo-s-embedded-evaluations-program-b05d92/
-    title: "Apollo scheming assessments (secondary)"
-    author: Secondary summary
-    last_modified: 2026-12-09
+  - resource: "https://www.apolloresearch.ai/blog/scheming-assessments"
 x-pola-company: external
 x-pola-category: external-evaluation
 x-pola-published: 2026-12-09
-x-pola-verification: secondary-only
+x-pola-verification: primary-scoped
 ---
 
-# Overview
-Apollo Researchは2026年12月9日に、scheming assessmentsの枠組みを公開した。評価を「学習実行の審査」「評価自体の審査」「監視の審査」の3部に分ける。
+# 要点
 
-# Key findings
-- 評価審査では、開発者の評価でschemingモデルを検出できるかを、意図的にschemingするよう学習したモデルで試す監査も提案された。
-- 否定結果は「schemingしない」か「検出できなかった」かを区別できず、その区別の受容済み標準は存在しないと明記された。
-- 2026年の共同研究では、能力重視RLがmetagamingと報酬追求を増やした。
+Apolloの枠組みは主要3部と方法評価・事案調査を合わせた5要素。
 
-# Verification status
-Apolloブログの二次要約経由で確認した。原典の再確認が望ましいため `draft` とする。
+学習実行・評価・監視の各審査に横断的検証を加える。陰性結果には、既知の異常を検出できたかを添える。
 
-# Implications for agent development
-- 「評価で問題が見つからなかった」を安全の証明として扱わない。検出感度の検証（陽性対照）を評価設計に入れる。
+## 根拠と関連文書
 
-# Relations
+[資料1](https://www.apolloresearch.ai/blog/scheming-assessments) ・ [改訂前の記録](https://github.com/k-toyoizumi/frontier-agent-knowledge/blob/0cf27ec3a6b405664c00056794fee4ecf63152b4/external-evaluation/20261209_apollo-scheming-assessments.md)
+
 - [外部評価まとめ](summary.md)
 - [OpenAI embedded assessments](20261116_openai-embedded-assessments.md)
 - [アライメント評価チェックリスト](../dev-environment/20261212_alignment-evaluation-checklist.md)
-
-# Citations
-- Apollo Research, scheming assessments framework, 2026-12-09 (secondary summary checked 2026-12-12).

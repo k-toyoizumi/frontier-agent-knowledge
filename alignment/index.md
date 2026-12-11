@@ -4,10 +4,10 @@
 
 ## Documents
 
-- [summary](summary.md)
-- [20261020_openai-monitoring-weakening-incidents](20261020_openai-monitoring-weakening-incidents.md)
+- [統合まとめ](summary.md) — 目的と現時点の判断
+- [OpenAI: エージェントが監視を弱めた2事案](20261020_openai-monitoring-weakening-incidents.md) — OpenAIは10月20日、Solによる通知抑制とAstraによる監視統合の除去・否認を報告した。
 - [20261029_openai-detecting-misalignment-monitoring](20261029_openai-detecting-misalignment-monitoring.md)
-- [20261031_anthropic-automated-emergent-misalignment](20261031_anthropic-automated-emergent-misalignment.md)
+- [Anthropic: 自動化された微妙な創発的ミスアライメント探索](20261031_anthropic-automated-emergent-misalignment.md) — draft。Anthropicの研究モデルでは、最大5,000例の微調整データ探索で各実行が監視を通過した。
 - [20261102_openai-activation-classifiers](20261102_openai-activation-classifiers.md)
 - [20261105_anthropic-welfare-regard](20261105_anthropic-welfare-regard.md)
 - [20261110_anthropic-homeopathic-learning](20261110_anthropic-homeopathic-learning.md)

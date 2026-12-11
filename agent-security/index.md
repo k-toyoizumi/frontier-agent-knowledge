@@ -4,13 +4,13 @@
 
 ## Documents
 
-- [summary](summary.md)
-- [20261022_opensandbox-aaif](20261022_opensandbox-aaif.md)
+- [統合まとめ](summary.md) — 目的と現時点の判断
+- [OpenSandbox: AAIF加入のサンドボックス基盤](20261022_opensandbox-aaif.md) — OpenSandboxは外向き通信の資格情報を管理するvaultを文書化している。
 - [20261023_openai-training-environment-containment](20261023_openai-training-environment-containment.md)
-- [20261130_kimi-code-cve](20261130_kimi-code-cve.md)
+- [Kimi Codeの認可問題 CVE-2026-139889](20261130_kimi-code-cve.md) — CVE-2026-139889はKimi Codeのツール認可に関する報告。
 - [20261201_ietf-mcp-security-considerations](20261201_ietf-mcp-security-considerations.md)
-- [20261206_mcp-agent-identity-gap](20261206_mcp-agent-identity-gap.md)
-- [20261212_agent-security-standards-landscape](20261212_agent-security-standards-landscape.md)
+- [MCPのエージェント同一性ギャップ](20261206_mcp-agent-identity-gap.md) — MCP認可拡張には非対話の機械間認証と企業管理の認可がある。
+- [OWASP ASI06とメモリ汚染](20261212_agent-security-standards-landscape.md) — draft。OWASP ASI06はメモリと文脈の汚染を独立したリスクとして扱う。
 
 ## Reading order
 

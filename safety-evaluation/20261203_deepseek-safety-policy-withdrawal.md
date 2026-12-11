@@ -1,42 +1,34 @@
 ---
 type: Governance Note
-title: "DeepSeek安全方針の公開と翌日の撤回"
-description: "DeepSeekは能力段階と安全マージンに基づく公開可否の方針を公開したが翌日に削除され、将来の最上位モデルがダウンロード可能とは限らなくなった。"
+title: "DeepSeekの安全方針要約と掲載状況"
+description: "DeepSeekの2026年12月版方針要約を確認。方針撤回は未確認。"
 tags: [governance, deepseek, open-weights]
 status: draft
 stale_after: 2027-01-12T00:00:00+09:00
-generated: { by: muse/pola, at: 2026-12-12T00:50:00+09:00 }
+generated: { by: process:chatgpt-codex, at: "2026-12-12T01:15:48+09:00" }
 verified: []
 sources:
-  - id: deepseek-safety-policy
-    resource: https://www.trustthebench.com/news/deepseek-open-weight-release-safety-policy
-    title: "DeepSeek safety policy publication and withdrawal (secondary)"
-    author: Secondary reporting
-    last_modified: 2026-12-04
+  - resource: "https://fe-static.deepseek.com/chat/transparency/b1175a43248a48eecf814aea5f31a97ee12a229b3f11fc782d68e3d89424752e.pdf"
+  - resource: "https://fourweekmba.com/ai-deepseek-pulls-its-new-ai-risk-policy-from-its-website/"
 x-pola-company: deepseek
 x-pola-category: safety-evaluation
 x-pola-published: 2026-12-03
-x-pola-verification: secondary-only
+x-pola-verification: partial
 ---
 
-# Overview
-DeepSeekは2026年12月3日に「AI Systemic Risk Management Policy Summary」をTransparency Centerへ公開し、翌12月4日に削除した。理由の公式説明はない。原典PDFは現在取得できず、内容は複数の二次報道の一致点による。
+# 要点
 
-# Key findings
-- サイバー攻撃、化学・生物、有害な操作、制御喪失の4領域ごとにL1〜L3の3段階を設定し、L3（世界フロンティア以上）は内部文書化された安全マージンを示せない限りオープンウェイト公開不可とした。
-- L2以上では7名以上の倫理委員会が公開を差し止め可能とし、今後の一般モデル公開ではモデルカードに「何を試験し、誰が測り、なぜ公開したか」を記すと約束した。
-- 方針自体の撤回か、要約の取り下げかは不明である。12月6日時点でTransparency CenterにはV4とV3.2のモデルカードのみが残る。
+DeepSeekの2026年12月版方針要約を確認。方針撤回は未確認。
 
-# Verification status
-原典が取得不可のため二次報道に基づく。公式の再公開や説明を確認するまで `draft` とする。
+公式PDFのリスク階層表とガバナンス節では、重み公開にL2以上で委員会承認、L3で内部文書化した安全余裕を追加要求する。委員会は7名以上。英語ページのリンクは12月3日12:30 UTCにあり4日14:36には見えないとの二次報告。削除時刻・理由・方針失効は確定できない。
 
-# Implications for agent development
-- 将来のDeepSeek最上位モデルがダウンロード可能とは限らなくなった。依存する配備は代替経路を持つべきである。
-- 公開可否の判断材料（評価条件、安全マージン）の開示が論点になる。
+## 出典の区別
 
-# Relations
+第1資料は公式配布先のPDF索引本文で、現時点の一般アクセス可否や方針の有効性を保証しない。第2資料はFourWeekMBAによる保存ページの比較であり、公式撤回声明は未確認。
+
+## 根拠と関連文書
+
+[資料1](https://fe-static.deepseek.com/chat/transparency/b1175a43248a48eecf814aea5f31a97ee12a229b3f11fc782d68e3d89424752e.pdf) ・ [資料2](https://fourweekmba.com/ai-deepseek-pulls-its-new-ai-risk-policy-from-its-website/) ・ [改訂前の記録](https://github.com/k-toyoizumi/frontier-agent-knowledge/blob/0cf27ec3a6b405664c00056794fee4ecf63152b4/safety-evaluation/20261203_deepseek-safety-policy-withdrawal.md)
+
 - [安全性評価まとめ](summary.md)
 - [DeepSeek V4 Proの第三者評価](20261125_deepseek-v4-pro-concordia-audit.md)
-
-# Citations
-- DeepSeek, "AI Systemic Risk Management Policy Summary", published 2026-12-03, removed 2026-12-04 (secondary reporting checked 2026-12-12).

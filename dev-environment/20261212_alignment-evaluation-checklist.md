@@ -5,8 +5,12 @@ description: "評価意識と環境の現実味を点検し、本番挙動に近
 tags: [alignment, evaluation, checklist, playbook]
 status: stable
 stale_after: 2027-01-12T00:00:00+09:00
-generated: { by: muse/pola, at: 2026-12-12T00:35:00+09:00 }
+generated: { by: process:chatgpt-codex, at: "2026-12-12T01:15:48+09:00" }
 verified: []
+sources:
+  - resource: "../external-evaluation/20261120_metr-alignment-evaluation-discrimination.md"
+  - resource: "../external-evaluation/20261209_apollo-scheming-assessments.md"
+  - resource: "../safety-evaluation/20261210_anthropic-model-7-risk-update.md"
 x-pola-category: dev-environment
 x-pola-published: 2026-12-12
 ---
@@ -22,6 +26,9 @@ OpenAIとAnthropicのアライメント測定研究に基づく、エージェ�
 - [ ] 監視はCoTだけに依存せず、ツール呼び出しと成果物の検証を含む。監視回避の評価条件を明記している。
 - [ ] 停止機構と資格情報がエージェントの書き込み範囲外にあり、実行前ブロックの迂回試行まで測っている。
 - [ ] 自己評価と独立評価を区別し、評価環境の現実味の限界を報告に書いている。
+
+- [ ] 既知の模擬違反を検出でき、通常の対照例を通せた。見逃し・誤検知・中断を別集計し、分母と試行数を記録した。
+- [ ] 同じモデル版、課題、予算で指示・ツール変更前後を比較し、外部送信と長期保存の拒否をログで確認した。保護試験の失敗時は配備を中止した。
 
 # Relations
 - [開発環境への適用まとめ](summary.md)

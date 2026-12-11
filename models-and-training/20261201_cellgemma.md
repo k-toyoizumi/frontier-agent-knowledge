@@ -1,41 +1,31 @@
 ---
 type: Model Note
-title: "CellGemma: 細胞応答予測と実験検証の閉ループ"
-description: "単純ベースラインを全分割で超えることを主指標に据え、予測から選んだ候補を実際に湿式実験で検証した。"
+title: "CellGemmaの用途と検証範囲"
+description: "Google DeepMindはCellGemmaを細胞応答予測と仮想スクリーニングに位置づける。"
 tags: [google, gemma, ai-for-science, biology]
 status: draft
 stale_after: 2027-01-12T00:00:00+09:00
-generated: { by: muse/pola, at: 2026-12-12T00:50:00+09:00 }
+generated: { by: process:chatgpt-codex, at: "2026-12-12T01:15:48+09:00" }
 verified: []
 sources:
-  - id: cellgemma
-    resource: https://blog.pebblous.ai/blog/cellgemma-cell-response-open-model/en/
-    title: "CellGemma (secondary)"
-    author: Secondary explanation
-    last_modified: 2026-12-01
+  - resource: "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf"
+  - resource: "https://deepmind.google/models/gemma/cellgemma/"
 x-pola-company: google
 x-pola-category: models-and-training
 x-pola-published: 2026-12-01
-x-pola-verification: secondary-only
+x-pola-verification: partial
 ---
 
-# Overview
-Google DeepMindは2026年12月1日にCellGemmaを公開した。Gemma 4 E4B基盤（実効4.5B／総量8B、Apache 2.0）で、薬剤・遺伝子編集などの摂動に対する細胞の転写応答を予測する。約5億6,400万の単一細胞プロファイル（約5,000億トークン）で事前学習された。
+# 要点
 
-# Key findings
-- 10データセット・32の保持分割で、集団平均応答ベースライン（32.7%）を全分割で上回り、正規化回復48.9%だった。比較した既存手法の最良は31%でベースライン未満である。
-- 仮想スクリーニング（19,880遺伝子＋15,000化合物）から選んだ候補を実際に5件検証し、1件が3細胞株すべてで表面抗原を上げ、うち2株でCAR-T殺傷が改善した。
-- 弱みとして、ゲノム全体のROC-AUC回復は0.093でscGPTの0.408に劣る（指標による逆転）。
+Google DeepMindはCellGemmaを細胞応答予測と仮想スクリーニングに位置づける。
 
-# Verification status
-Google DeepMindブログとHugging Faceを二次解説経由で確認した。原典の再確認が望ましいため `draft` とする。
+旧稿のROC-AUC値と指標逆転は一次論文で照合できず、採用を保留する。
 
-# Implications for agent development
-- 「単純ベースラインを全分割で超えるか」を主指標に据えた評価設計と、予測→湿式実験検証の閉ループが、科学向けエージェントの型になる。
-- ai-for-scienceカテゴリの候補事例である。現時点では1件のため本カテゴリに置き、量が増えたら分離を検討する。
+一次論文の要旨では、32の保持条件における差分発現の相関で、到達可能な信号の49%を回復した。集団平均ベースラインは33%、比較した広範囲対応の既報モデルの最高値は31%。この比較の対象は当該指標であり、全指標・全分割での優位性は未確認。モデルに基づく候補選択と前向き試験は、仮想スクリーニングの順位を臨床効果と区別する例である。
 
-# Relations
+## 根拠と関連文書
+
+[資料1](https://deepmind.google/models/gemma/cellgemma/) ・ [改訂前の記録](https://github.com/k-toyoizumi/frontier-agent-knowledge/blob/0cf27ec3a6b405664c00056794fee4ecf63152b4/models-and-training/20261201_cellgemma.md)
+
 - [モデルと学習まとめ](summary.md)
-
-# Citations
-- Google DeepMind, CellGemma, 2026-12-01 (secondary explanation checked 2026-12-12).
