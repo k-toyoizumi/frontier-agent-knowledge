@@ -1,5 +1,10 @@
 # Log
 
+## 2026-12-12（エージェント開発の分類）
+
+- [単一エージェント開発](single-agent-development/index.md)と[マルチエージェント開発](multi-agent-development/index.md)を独立カテゴリ化。実行基盤と共通部品はエージェント工学に置き、移した文書の旧パスには後継への案内を残した。
+- Anthropicの統治研究の要約に内部運用観測と実験の区別を補った。
+
 ## 2026-12-12（毎日収集・原典確認と新規14件）
 
 - Anthropic Alignment Risk UpdateとAI R&D Risk Updateの原典PDFを確認し、Model 7文書のdraftを解除した。二次要約の監視回避率（13%/14%/36%）は原典で確認できず撤回し、条件付き主張に置き換えた。
