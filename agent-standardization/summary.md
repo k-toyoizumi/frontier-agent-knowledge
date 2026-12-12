@@ -26,6 +26,8 @@ x-pola-published: 2026-12-12
 | 知識 | OKF v0.3 | エージェント向け知識形式 | 適合性と検証リセット |
 | 移植性 | Interoperable Context | 文脈資産の製品間移動 | 宣言段階、新仕様なし |
 
+- 2026-12-11にPostmanがSkills over MCP対応を出荷しSHA-256マニフェスト検証を実装した。仕様変更ではなく実装進展であり、対応表の一次確認は未実施である。
+
 # Key principles
 - 仕様の存在と実装の対応は別である。ホストごとの対応版と拡張を実機で確認する。
 - スキルとMCPサーバーの内容は信頼できない入力である。ハッシュ、承認、権限範囲、監査ログで守る。脅威と統制の詳細はagent-securityカテゴリに置く。
@@ -49,3 +51,4 @@ x-pola-published: 2026-12-12
 - [AGENTS.md](20251209_agents-md-aaif.md)
 - [AAIF新規プロジェクト](20261022_aaif-open-responses-openenv-opensandbox.md)
 - [OKF v0.3](20261118_okf-v0-3.md)
+- [Postman Skills over MCP](20261211_postman-skills-over-mcp.md)

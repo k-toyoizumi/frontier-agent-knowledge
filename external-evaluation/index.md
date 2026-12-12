@@ -12,7 +12,10 @@ METR、Apollo Research、UK AISI、Concordia AIなど、第三者評価機関に
 - [20261208_aisi-kimi-k3-1-pro-vs-mythos-5](20261208_aisi-kimi-k3-1-pro-vs-mythos-5.md)
 - [20261208_apollo-rare-severe-incidents](20261208_apollo-rare-severe-incidents.md)
 - [20261209_apollo-scheming-assessments](20261209_apollo-scheming-assessments.md)
+- [20261202_aisi-monitorability-decline](20261202_aisi-monitorability-decline.md)
 - [20261212_aisi-monitorability-decline](20261212_aisi-monitorability-decline.md)
+
+- [METR敵対者と向き合うエージェント](20261211_metr-agents-vs-adversaries.md)
 
 ## Reading order
 

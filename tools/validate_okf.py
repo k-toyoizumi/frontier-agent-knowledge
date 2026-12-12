@@ -10,7 +10,7 @@ import os, re, sys
 from datetime import datetime, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CATS = ["alignment","agent-standardization","agent-engineering","agent-security","safety-evaluation","external-evaluation","models-and-training","embodied-agents","dev-environment"]
+CATS = ["alignment","agent-standardization","agent-engineering","agent-security","safety-evaluation","external-evaluation","models-and-training","embodied-agents","dev-environment","essays-and-philosophy"]
 RESERVED = {"index.md", "log.md"}
 
 def frontmatter(text):

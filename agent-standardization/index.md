@@ -17,6 +17,8 @@ MCP、Agent Skills、AGENTS.md、A2A、Interoperable Context、OKFなど、エ�
 - [20261207_skills-over-mcp-implementation-status](20261207_skills-over-mcp-implementation-status.md)
 - [20261208_a2a-status](20261208_a2a-status.md)
 
+- [Postman Skills over MCP](20261211_postman-skills-over-mcp.md)
+
 ## Reading order
 
 1. `summary.md` で統合見解を読む。

@@ -20,7 +20,7 @@ GoogleのOpen Knowledge Format（OKF）v0.3に準拠します。各文書はYAML
 
 ## カテゴリ
 
-alignment / agent-standardization / agent-engineering / agent-security / safety-evaluation / external-evaluation / models-and-training / embodied-agents / dev-environment
+alignment / agent-standardization / agent-engineering / agent-security / safety-evaluation / external-evaluation / models-and-training / embodied-agents / dev-environment / essays-and-philosophy
 
 ## 読み方
 

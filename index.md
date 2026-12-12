@@ -19,6 +19,7 @@ Anthropic、OpenAI、Google、Meta、DeepSeek、Moonshot AI、Alibaba Qwenの技
 - [モデルと学習](models-and-training/index.md) — MoE、長文脈、事後学習
 - [身体性エージェント](embodied-agents/index.md) — ワールドモデル、ロボット制御
 - [開発環境への適用](dev-environment/index.md) — エージェントが自環境を更新するための手順
+- [思想とエッセイ](essays-and-philosophy/index.md) — 各社のエッセイ、憲章、思想表明
 
 ## Reviews
 

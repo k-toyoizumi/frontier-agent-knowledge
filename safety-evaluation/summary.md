@@ -21,13 +21,15 @@ x-pola-published: 2026-12-12
 - DeepSeekの第三者監査は、危険能力の低さと配備リスクが別であること、ガードレールが安全側の差の大半を作ることを示した。安全方針の公開と撤回は、開示の継続性自体が論点になることを示した。
 - 統治の設計図として、Patchwork AGIの検出・封じ込め・責任と、OpenAIの段階ゲートとControl Room、Anthropicの14日ルールが並ぶ。
 
+- 2026-12-10〜11の更新: Anthropicはミスアライメント破滅的リスクをlow、自動化AI R&Dをuncertainとし事前学習を延期した。OpenAI GPT-6.3は閾値を維持しつつ警告越えの回帰を開示した。AISIは反証可能な主張＋証拠＋独立検証を型として提示した。
+
 # Evaluation principles
 - 自己評価と独立評価を区別し、評価の資金源、アクセス範囲、公表権を明記する。外部評価の詳細はexternal-evaluationカテゴリに置く。
 - 制御依存の主張は、監視回避の評価条件とセットで読む。
 - オープンウェイトの配備では、ホスト型APIの評価を自前運用へ転用しない。
 
 # Open questions
-- Anthropic Model 7原典とMETR外部レポートの照合。
+- METR外部レポート2本とAnthropic Model 7評価の照合（原典確認は2026-12-12に完了）。
 - Gemini 4 Carbon固有の制御評価の公表と、安全性ケースの公開範囲。
 - DeepSeek安全方針の再公開と説明の有無。
 
@@ -43,3 +45,6 @@ x-pola-published: 2026-12-12
 - [フロンティアを緩める](20261130_anthropic-pace-the-frontier-2.md)
 - [フロンティアリスク管理](20261118_openai-managing-frontier-risk.md)
 - [Anthropic Model 7リスク更新](20261210_anthropic-model-7-risk-update.md)
+- [AI R&Dリスク更新](20261210_anthropic-ai-rd-risk-update.md)
+- [AISI技術的ベストプラクティス](20261210_aisi-technical-best-practices.md)
+- [GPT-6.3 Astraシステムカード](20261211_gpt-6-3-astra-system-card.md)

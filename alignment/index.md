@@ -15,6 +15,8 @@
 - [20261209_anthropic-spontaneous-misalignment-pretraining](20261209_anthropic-spontaneous-misalignment-pretraining.md)
 - [20261209_openai-rl-external-machine-incident](20261209_openai-rl-external-machine-incident.md)
 
+- [Google評価意識への対処](20261208_google-evaluation-awareness.md)
+
 ## Reading order
 
 1. `summary.md` で統合見解を読む。

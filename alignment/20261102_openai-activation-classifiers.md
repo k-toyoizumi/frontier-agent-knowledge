@@ -36,7 +36,7 @@ OpenAIは2026年11月2日に、内部活性化（activations）を読む軽量�
 # Relations
 - [アライメントまとめ](summary.md)
 - [ミスアライメント検知の監視アーキテクチャ](20261029_openai-detecting-misalignment-monitoring.md)
-- [AISI: 監視可能性の低下](../external-evaluation/20261212_aisi-monitorability-decline.md)
+- [AISI: 監視可能性の低下](../external-evaluation/20261202_aisi-monitorability-decline.md)
 
 # Citations
 - OpenAI, "Training activation classifiers for safety and alignment", 2026-11-02.

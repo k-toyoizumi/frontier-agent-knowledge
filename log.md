@@ -1,5 +1,18 @@
 # Log
 
+## 2026-12-12（毎日収集・原典確認と新規14件）
+
+- Anthropic Alignment Risk UpdateとAI R&D Risk Updateの原典PDFを確認し、Model 7文書のdraftを解除した。二次要約の監視回避率（13%/14%/36%）は原典で確認できず撤回し、条件付き主張に置き換えた。
+- 新規文書14件を追加: GPT-6.3 Astra発表とシステムカード、Anthropic RSIワーキングペーパー、Google評価意識、METR敵対者評価、AISIベストプラクティス、Postman Skills over MCP、MCP CVE続報、Gemini Transcribe 1、Qwen-SVG、Meta脳モデル、TorchTitan×Vera Rubin、AlphaFold Kinome/CANOS、AI R&Dリスク更新。
+- draft解除4件（Model 7、AISI監視可能性、Apollo scheming、SEP-3398）。AISI監視可能性は発表日を2026-12-02へ訂正しファイル名も変更した。
+- DeepSeekは期間内新規なし、MoonshotはKimi Flash報道が未確認のため文書化せず次回再確認とした。
+
+## 2026-12-12（思想とエッセイ）
+
+- 新カテゴリ essays-and-philosophy を追加。7社＋METR/AISIの公式エッセイ、憲章、インタビュー、思想表明36件を収録し、統合まとめを作成。
+- 立場の区別をフロントマター `x-pola-voice` で記録（公式／指導者個人／インタビュー／元責任者個人）。
+- 未確認の一次ソース（Personal Superintelligence一次ページ、GTC講演公式ページ、克制発言）は draft として明記。
+
 ## 2026-12-12（自己改善）
 
 - 検証スクリプトを強化: まとめへのリンク漏れ・リンク切れ・後継指定先の欠落をエラー化し、draftと期限切れを警告として一覧化。

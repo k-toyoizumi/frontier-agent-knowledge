@@ -21,6 +21,8 @@ x-pola-published: 2026-12-12
 - OWASPは永続メモリ汚染と自律ツール実行の複合を主眼に置く。プロンプト注入に確実な防止策はないため、被害範囲の限定が防御になる。
 - エージェント製品自体もCVE管理の対象である。
 
+- 2026-12-09のMCP CVE（Kong間接注入、CircleCI Host検証欠如）は、ツール出力に攻撃者制御データが混ざる経路と秘密情報を出力に含める設計の組み合わせが事故になることを示した。
+
 # Threat and control map
 | 脅威 | 主な統制 | 根拠 |
 |---|---|---|
@@ -43,3 +45,4 @@ x-pola-published: 2026-12-12
 - [OpenSandbox](20261022_opensandbox-aaif.md)
 - [エージェントセキュリティ標準の現在地](20261212_agent-security-standards-landscape.md)
 - [Kimi Code CVE](20261130_kimi-code-cve.md)
+- [MCP CVE続報](20261209_mcp-cve-kong-circleci.md)

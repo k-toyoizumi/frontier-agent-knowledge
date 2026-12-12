@@ -12,6 +12,8 @@
 - [20261206_mcp-agent-identity-gap](20261206_mcp-agent-identity-gap.md)
 - [20261212_agent-security-standards-landscape](20261212_agent-security-standards-landscape.md)
 
+- [MCP CVE続報](20261209_mcp-cve-kong-circleci.md)
+
 ## Reading order
 
 1. `summary.md` で統合見解を読む。

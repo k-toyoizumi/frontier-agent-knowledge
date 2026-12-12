@@ -20,6 +20,8 @@ x-pola-published: 2026-12-12
 - Apollo Researchは、危害が稀な重篤事象に支配されることと、否定結果が「しない」と「検出できなかった」を区別できないことを示した。
 - OpenAIのembedded assessmentsは、外部専門家への深いアクセスと引き換えに情報留保と公表証拠の制限を持つ。AnthropicのMETRアクセス条件（拒否権なし公表権）と対照的である。
 
+- METR 2026-12-11は玩具環境で公開モデルがセキュリティ専門家に勝ち、強いワーカーも注入に逸脱することを示した。人間の監視速度を前提にした統制が実行量で破れる方向の独立証拠である（8ラン・緩和モデル使用の留保付き）。
+
 # How to read external evaluations
 - 資金源、アクセス範囲、公表権、対象モデルの版と安全策の有無を確認する。
 - 企業の自己評価と食い違う場合は、条件の違い（安全策無効化、ハーネス、試行数）を先に点検する。
@@ -36,6 +38,8 @@ x-pola-published: 2026-12-12
 - [OpenAI embedded assessments](20261116_openai-embedded-assessments.md)
 - [AISI Zero Energy](20261201_aisi-zero-energy-cyber-range.md)
 - [AISI Kimi比較](20261208_aisi-kimi-k3-1-pro-vs-mythos-5.md)
-- [AISI監視可能性の低下](20261212_aisi-monitorability-decline.md)
+- [AISI監視可能性の低下](20261202_aisi-monitorability-decline.md)
+- [AISI監視可能性（旧ファイル名、deprecated）](20261212_aisi-monitorability-decline.md)
 - [Apollo稀な重篤事象](20261208_apollo-rare-severe-incidents.md)
 - [Apollo scheming評価](20261209_apollo-scheming-assessments.md)
+- [METR敵対者と向き合うエージェント](20261211_metr-agents-vs-adversaries.md)

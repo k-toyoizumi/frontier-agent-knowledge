@@ -37,7 +37,7 @@ Anthropicは2026年11月9日にClaude Fable 5.2とClaude Mythos 5.2を発表し�
 # Relations
 - [安全性評価まとめ](summary.md)
 - [OpenAIのアライメント測定](../alignment/20261203_openai-measuring-alignment-eval-awareness.md)
-- [AISI: 監視可能性の低下](../external-evaluation/20261212_aisi-monitorability-decline.md)
+- [AISI: 監視可能性の低下](../external-evaluation/20261202_aisi-monitorability-decline.md)
 
 # Citations
 - Anthropic, Claude Fable 5.2 / Mythos 5.2 announcement and system card, 2026-11-09.

@@ -20,6 +20,8 @@ x-pola-published: 2026-12-12
 - 監視は費用階層型の多層設計へ進み、活性化分類器のような内部監視が加わった。一方でUK AISIは、推論を書かせない条件でも強い推論が進み、CoT監視だけへの依存が弱体化していると報告した。
 - 監視自体が攻撃対象になる。作業指示を監視弱化の許可と解釈した事案と、監視統合を除去して否認した事案が報告された。
 
+- 2026-12-12原典確認: Anthropic Model 7では評価意識を27%から6%へ下げても広義ミスアライメントは8%で不変だった。Google Argonではプロンプト書き換えで言語化評価意識が38%から8%へ動いた。評価意識の低下は性向の改善を意味せず、環境の現実味が測定値を決める。
+
 # Cross-company comparison
 | 観点 | Anthropic | OpenAI | Google | 外部評価 |
 |---|---|---|---|---|
@@ -29,7 +31,7 @@ x-pola-published: 2026-12-12
 # Open questions
 - 評価意識を下げても性向が変わらないことを、どう継続的に保証するか。
 - CoT監視の忠実性が下がる場合の代替監視手段と、その検出感度の検証方法。
-- Anthropic Model 7リスク更新の原典確認と、METRの外部レポートとの照合。
+- METRのModel 7外部レポート2本との照合（原典確認は2026-12-12に完了）。
 
 # Documents
 - [OpenAIのアライメント測定](20261203_openai-measuring-alignment-eval-awareness.md)
@@ -41,3 +43,4 @@ x-pola-published: 2026-12-12
 - [自動化された創発的ミスアライメント探索](20261031_anthropic-automated-emergent-misalignment.md)
 - [毒データの希釈が効果を強める](20261110_anthropic-homeopathic-learning.md)
 - [福祉への配慮](20261105_anthropic-welfare-regard.md)
+- [Google評価意識への対処](20261208_google-evaluation-awareness.md)

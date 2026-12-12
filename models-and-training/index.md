@@ -25,6 +25,18 @@
 - [20261204_qwen4-35b-a3b](20261204_qwen4-35b-a3b.md)
 - [20261208_muse-ember-1-1](20261208_muse-ember-1-1.md)
 
+- [GPT-6.3 Astra](20261211_gpt-6-3-astra.md)
+
+- [Gemini Transcribe 1](20261210_gemini-transcribe-1.md)
+
+- [Qwen-SVG](20261209_qwen-svg.md)
+
+- [Meta脳モデル](20261210_meta-brain-models.md)
+
+- [TorchTitan×Vera Rubin](20261210_meta-torchtitan-vera-rubin.md)
+
+- [AlphaFold KinomeとCANOS](20261210_google-alphafold-kinome-canos.md)
+
 ## Reading order
 
 1. `summary.md` で統合見解を読む。

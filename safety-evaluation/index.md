@@ -17,6 +17,12 @@
 - [20261206_agent-harness-safety-effect](20261206_agent-harness-safety-effect.md)
 - [20261210_anthropic-model-7-risk-update](20261210_anthropic-model-7-risk-update.md)
 
+- [AI R&Dリスク更新](20261210_anthropic-ai-rd-risk-update.md)
+
+- [AISI技術的ベストプラクティス](20261210_aisi-technical-best-practices.md)
+
+- [GPT-6.3 Astraシステムカード](20261211_gpt-6-3-astra-system-card.md)
+
 ## Reading order
 
 1. `summary.md` で統合見解を読む。
