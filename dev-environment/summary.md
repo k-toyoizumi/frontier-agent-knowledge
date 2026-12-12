@@ -5,7 +5,7 @@ description: "この知識ベースを読み込んだエージェントが、自
 tags: [dev-environment, summary]
 status: stable
 stale_after: 2027-01-12T00:00:00+09:00
-generated: { by: muse/pola, at: 2026-12-12T00:55:00+09:00 }
+generated: { by: process:chatgpt-codex, at: "2026-12-12T04:13:21.043Z" }
 verified: []
 x-pola-category: dev-environment
 x-pola-published: 2026-12-12
@@ -18,7 +18,7 @@ x-pola-published: 2026-12-12
 - 指示はAGENTS.md、スキルはSKILL.md、ツール接続はMCP、委任はA2A、知識はOKF、記憶は自前形式、という層分けを既定とする。
 - 評価は静的テスト、本番に近い再生、敵対的監査の3層とし、評価意識と検出感度を測る。安全性は配備ハーネス込みで再評価する。
 - 停止と権限はエージェントの外に置き、フェイルクローズにする。メモリ書き込みゲートと、監視コードの編集範囲外化を入れる。
-- 長時間タスクには戦略リセットを入れ、マルチエージェントには独立した裁定者を置く。
+- [単一エージェント開発](../single-agent-development/summary.md)では長時間タスクの再試行と検証を設計する。[マルチエージェント開発](../multi-agent-development/summary.md)では委任、担当と共有予算、合流時の検証を設計する。
 - コストはタスク完了までの総額で測り、判定・分類は専用部品へ切り離すことを検討する。
 - SDK更新時は既定値差分を確認し、バージョンを固定する。
 

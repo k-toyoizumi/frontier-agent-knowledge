@@ -1,6 +1,9 @@
 # エージェント工学
 
-長期タスク、マルチエージェント統治、ハーネス設計、コストと品質など、エージェントを実務で動かすための設計知識。
+実行基盤と共通部品の設計知識。
+
+- [単一エージェントによる開発](../single-agent-development/index.md)
+- [マルチエージェントによる開発](../multi-agent-development/index.md)
 
 ## Documents
 

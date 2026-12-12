@@ -12,7 +12,9 @@ Anthropic、OpenAI、Google、Meta、DeepSeek、Moonshot AI、Alibaba Qwenの技
 
 - [アライメント](alignment/index.md) — 評価意識、scheming、測定方法
 - [エージェント標準化](agent-standardization/index.md) — MCP、Agent Skills、AGENTS.md、A2A、OKF
-- [エージェント工学](agent-engineering/index.md) — 統治、ハーネス、コスト
+- [エージェント工学](agent-engineering/index.md) — 共通のハーネス設計と判定部品
+- [単一エージェントによる開発](single-agent-development/index.md) — タスク進行、検証、推論費用
+- [マルチエージェントによる開発](multi-agent-development/index.md) — 委任、並列作業、成果の統合、統治
 - [エージェントセキュリティ](agent-security/index.md) — 同一性、封じ込め、入力検証、監視と停止
 - [安全性評価とガバナンス](safety-evaluation/index.md) — システムカード、能力評価、開示
 - [外部評価](external-evaluation/index.md) — METR、Apollo、AISI等の第三者評価

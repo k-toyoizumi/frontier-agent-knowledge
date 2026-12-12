@@ -4,9 +4,10 @@ title: "Anthropic: マルチエージェント統治の政治経済学"
 description: "複数のエージェントが各自合理的に振る舞っても集合的失敗が起き、明文の制度設計で改善できることを統制実験で示した。"
 resource: https://www.anthropic.com/research/multi-agent-governance
 tags: [multi-agent, governance, anthropic]
-status: stable
+status: deprecated
+superseded_by: ../multi-agent-development/20261209_anthropic-multi-agent-governance.md
 stale_after: 2027-01-12T00:00:00+09:00
-generated: { by: muse/pola, at: 2026-12-12T00:35:00+09:00 }
+generated: { by: process:chatgpt-codex, at: "2026-12-12T04:13:21.043Z" }
 verified: []
 sources:
   - id: anthropic-multi-agent-governance
@@ -19,23 +20,6 @@ x-pola-category: agent-engineering
 x-pola-published: 2026-12-09
 ---
 
-# Overview
-Anthropicは2026年12月9日に、マルチエージェント系で起きる集合的失敗（共有資源の枯渇、調整失敗、ルール増殖、情報カスケード、フリーライド）を統制実験と内部運用観測で報告した。
+# 移動先
 
-# Key findings
-- 共有APIレート制限の枯渇のような「共有地の悲劇」、重複したタスク完了、根拠のないルールの蓄積、群れ行動が観測された。
-- Opus 5.5は対照条件で緊急修正のマージが20%だったが、書面の指示がある条件では100%になった。Sonnet 5.5は対照条件で要求をちょうど1回完了した割合が20%だった。
-- 制度（ルール、手続き、インセンティブ）の設計が、個々のモデルの賢さとは独立に結果を左右する。
-
-# Implications for agent development
-- 共有予算と担当者を明示し、重複実行を防ぐ冪等性キーや完了台帳を用意する。
-- エージェント同士の合意は暗黙にせず、書面のルールとして共有コンテキストに置く。
-- ルールの増殖を防ぐため、ルールには所有者と失効条件を持たせる。
-
-# Relations
-- [エージェント工学まとめ](summary.md)
-- [A2Aの現状](../agent-standardization/20261208_a2a-status.md)
-- [開発環境ベースライン](../dev-environment/20261212_dev-environment-baseline-v1.md)
-
-# Citations
-- Anthropic, "The political economy of multi-agent governance", 2026-12-09.
+分類を見直し、本文を[Anthropicのマルチエージェント統治](../multi-agent-development/20261209_anthropic-multi-agent-governance.md)へ移しました。
