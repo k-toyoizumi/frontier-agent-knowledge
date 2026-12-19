@@ -23,6 +23,8 @@
 
 - [GPT-6.3 Astraシステムカード](20261211_gpt-6-3-astra-system-card.md)
 
+- [Meta PSIVal](20261211_meta-psival.md)
+
 ## Reading order
 
 1. `summary.md` で統合見解を読む。

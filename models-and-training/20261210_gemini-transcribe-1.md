@@ -23,10 +23,11 @@ Google DeepMindは2026年12月10日にGemini Transcribe 1とTranscribe Live 1の
 
 # Key findings
 - フロンティア安全性はGemini 3.1 Proと3.7 Flashの評価を流用し、両モデルともTracked/Critical Capability Levelsに到達せず、Transcribeに有意な新能力はないため到達見込みなしとGoogleは主張する。自己評価であり、評価の流用条件（能力が増えていないことの根拠）が前提になる。
-- WER 2.2%等の性能数値はカード本文で確認できず、Google発表経由の二次引用のみであるため数値として確定しない。
+- WERはモデルカード本文に記載がなく、公式ブログ本文を引用した二次ミラーで「Transcribe 1が非ストリーミング2.2%（従来2.6%から改善）、Live 1がストリーミング2.6%（Artificial Analysis全体3位）、Voice ArenaでLive 1がストリーミングWER・固有表現精度1位」と確認した（2026-12-13）。評価手法ページはFLEURS / Artificial Analysis（AA-WER）/ Voice Arena / SVQの使用を明記するが結果は図表のみで、図中の個別数値は未確認。
+- 限界として幻覚・不正確さ、低リソース方言や騒音での精度低下、15分超の話者分離での切り捨て・過分割・タイムスタンプずれがモデルカードに明記されている。
 
 # Verification status
-モデルカード原典で日付・仕様・流用方式を確認した。性能数値の原典確認が残るため `draft` とする。
+モデルカード原典で日付・仕様・限界・流用方式を確認した（2026-12-13再確認）。WERは公式ブログ引用の二次ミラー経由で、モデルカード原典に数値がないため `draft` を維持する。
 
 # Implications for agent development
 - 専用モデルへの評価流用は「能力が増えていない」根拠とセットで記録する。流用を無条件の安全証明として扱わない。

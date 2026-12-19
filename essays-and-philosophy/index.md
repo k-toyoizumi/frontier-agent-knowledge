@@ -43,8 +43,13 @@
 
 - [再帰的自己改善WP](20261210_anthropic-rsi-working-paper.md)
 
+- [Amodei「60 Minutes」インタビュー：作り方は分かっても中身は分からない](20261213_amodei-60-minutes.md)
+
 ## Reading order
 
 1. `summary.md` で統合見解を読む。
 2. 根拠が必要な場合は日付付き文書（`yyyymmdd_` 形式）へたどる。
 3. `x-pola-voice` で立場（公式／個人／インタビュー）を確認する。
+- [OpenAI人間の理解の保持](20261214_openai-preserving-human-understanding.md)
+- [OpenAI: 人間の制御の速度で進む（Advancing at the Pace of Human Control）](20261215_openai-advancing-pace-human-control.md)
+- [OpenAI Public Benefit Impact Report 2026](20261217_openai-pbc-impact-report-2026.md)

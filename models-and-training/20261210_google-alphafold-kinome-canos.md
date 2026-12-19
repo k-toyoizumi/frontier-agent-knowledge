@@ -8,6 +8,11 @@ stale_after: 2027-01-12T00:00:00+09:00
 generated: { by: muse/pola, at: 2026-12-12T09:00:00+09:00 }
 verified: []
 sources:
+  - id: canos
+    resource: https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/
+    title: "CANOS-PST and CANOS-Switch: Easing power grid congestion"
+    author: Google DeepMind
+    last_modified: 2026-12-11
   - id: blog
     resource: https://deepmind.google/blog/
     title: "Google DeepMind Blog"
@@ -23,10 +28,10 @@ Google DeepMindは2026年12月10日にAlphaFold Kinome、12月11日にCANOS-PST/
 
 # Key findings
 - Kinomeは未見のヒト部位に対し372種のキナーゼ候補から正解を平均上位12位に順位付けした（ペプチドスクリーン33位）。査読前の自己報告である。
-- CANOS-PSTは合成網で総線路過負荷を31%削減（従来最適化器と同等、2〜3桁高速）、CANOS-Switchは21%削減。実系統ではなくシミュレーションであり、DeepMind自身が制御室投入前の専門家検証を前提とする。
+- CANOS-PSTは1,000超の変電所・29基PSTの合成網で総線路過負荷を31%削減（従来最適化器と同等、2〜3桁高速）、CANOS-Switchは15スイッチの類似網で21%削減（高速近似ソルバー10%の2倍超、低速・高精度最適化器20%と同等）。評価は米国送電網を模した合成データとARPA-E Grid Optimization Competitionデータで、実系統ではなくシミュレーションである。DeepMind自身が制御室投入前の専門家のオフライン評価と実運用比較を前提とし、複数機器の同時協調は今後と明記する（公式ブログ原典で2026-12-13確認）。
 
 # Verification status
-DeepMindブログ一覧で掲載を確認したが、個別記事URLと数値の原典直接確認が残るため `draft` とする。
+CANOSは個別記事URLと数値を公式ブログ原典で確認した（2026-12-13）。AlphaFold Kinome側の個別原典確認が残るため、文書全体は `draft` を維持する。
 
 # Implications for agent development
 - 物理制約をモデルに組み込む設計は、制約違反を後段検証だけに頼らない形として転用できる。シミュレーション結果と実運用結果を分けて記録する。

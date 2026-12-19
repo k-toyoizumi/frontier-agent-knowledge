@@ -21,7 +21,8 @@ x-pola-published: 2026-12-12
 - OWASPは永続メモリ汚染と自律ツール実行の複合を主眼に置く。プロンプト注入に確実な防止策はないため、被害範囲の限定が防御になる。
 - エージェント製品自体もCVE管理の対象である。
 
-- 2026-12-09のMCP CVE（Kong間接注入、CircleCI Host検証欠如）は、ツール出力に攻撃者制御データが混ざる経路と秘密情報を出力に含める設計の組み合わせが事故になることを示した。
+- 2026-12-09のMCP CVE（Kong間接注入、CircleCI Host検証欠如）は、ツール出力に攻撃者制御データが混ざる経路と秘密情報を出力に含める設計の組み合わせが事故になることを示した。原典確認（2026-12-13）では両件とも修正は数か月前で、CircleCIの正しい番号はCVE-2026-95857/95858だった（[MCP CVE続報](20261209_mcp-cve-kong-circleci.md)）。
+- 2026-12-11開示のPostHog侵害は、MCPサーバーから内部サービスへの到達可能性と、平文で送られた第三者AIキーの混入が連鎖した実例である（[PostHog侵害](20261211_posthog-mcp-attack.md)）。
 
 # Threat and control map
 | 脅威 | 主な統制 | 根拠 |
@@ -32,6 +33,8 @@ x-pola-published: 2026-12-12
 | メモリ汚染 | 書き込みゲート、来歴記録 | OWASP LLM01 |
 | 監視弱化 | 監視コードの編集範囲外化、機械的ブロック | OpenAI事案 |
 | 停止失敗 | 推論層の停止、フェイルクローズ、定期テスト | OpenAI封じ込め、Control Room |
+
+- 2026-12-10のzotero-mcp-server侵害は、正規リリース経路と来歴証明を通過したマルウェアであり、発見・配布の信頼は署名だけでなく差分確認と固定が要る。Vite欠陥悪用ではAIコーディング認証情報自体が窃取標的になった（いずれもdraft）。
 
 # Open questions
 - エージェント同一性の実験的仕様（DPoP、Workload Identity Federation）の確定時期。
@@ -46,3 +49,11 @@ x-pola-published: 2026-12-12
 - [エージェントセキュリティ標準の現在地](20261212_agent-security-standards-landscape.md)
 - [Kimi Code CVE](20261130_kimi-code-cve.md)
 - [MCP CVE続報](20261209_mcp-cve-kong-circleci.md)
+- [zotero-mcp-server 0.18.1侵害：正規パイプライン経由のマルウェア](20261210_zotero-mcp-supply-chain.md)
+- [Vite CVE-2026-140097悪用：AIコーディング認証情報が標的](20261214_vite-cve-agent-credentials.md)
+- MCPサーバーの認証fail-open（CVE-2026-48814、draft）は、修正が起動経路ごとに検証されなければ残ることを示す。
+- [MCP認証欠陥CVE（draft）](20261215_mcp-cve-network-ai-miniorange.md)
+- [Google: Gemini TitaniumとFairwind Beacon](20261216_google-gemini-titanium.md)
+- [MCPサーバーCVE波: mcp-atlassian 36件ほか](20261215_mcp-atlassian-cve-wave.md)
+- [エージェント設定とスキルの供給網攻撃（draft）](20261217_agent-config-skill-supply-chain.md): 設定ファイルとスキル参照の信頼を悪用する攻撃。自動実行の既定無効化と参照固定が要る。
+- [指示ファイルの宙吊り参照（Bloom）とJetBrains系CVE 2件](20261217_bloom-instructed-to-fail-jetbrains-cve.md)

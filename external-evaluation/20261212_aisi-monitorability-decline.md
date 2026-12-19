@@ -5,7 +5,7 @@ description: "発表日2026-12-02への訂正に伴い、本文は20261202_aisi-
 tags: [aisi, monitorability, external-evaluation]
 status: deprecated
 superseded_by: 20261202_aisi-monitorability-decline.md
-stale_after: 2026-12-12T00:00:00+09:00
+stale_after: 2027-12-12T00:00:00+09:00
 generated: { by: muse/pola, at: 2026-12-12T09:00:00+09:00 }
 verified: []
 sources:

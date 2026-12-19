@@ -27,6 +27,9 @@ x-pola-published: 2026-12-12
 | 移植性 | Interoperable Context | 文脈資産の製品間移動 | 宣言段階、新仕様なし |
 
 - 2026-12-11にPostmanがSkills over MCP対応を出荷しSHA-256マニフェスト検証を実装した。仕様変更ではなく実装進展であり、対応表の一次確認は未実施である。
+- 2026-12-11のMCP参照サーバーv2.8.0／TypeScript SDK 2.5.0も仕様変更ではなく実装・セキュリティ保守で、資源上限とTOCTOU対策、脅威モデルの明示が論点になった（[MCP参照サーバーv2.8.0](20261211_mcp-servers-v2-8-0.md)）。
+
+- 2026-12-14、Googleが発見と信頼の層（AI Catalog／ARD）を公表した。MCP・スキル・A2Aを索引し、署名付き信頼マニフェストと実行時認可の分離を核とする。仕様と実装（SAP GA等）は分けて記録し、対象7社の対応表は未確認である（[ARDとAI Catalog](20261214_ard-ai-catalog.md)）。
 
 # Key principles
 - 仕様の存在と実装の対応は別である。ホストごとの対応版と拡張を実機で確認する。
@@ -52,3 +55,8 @@ x-pola-published: 2026-12-12
 - [AAIF新規プロジェクト](20261022_aaif-open-responses-openenv-opensandbox.md)
 - [OKF v0.3](20261118_okf-v0-3.md)
 - [Postman Skills over MCP](20261211_postman-skills-over-mcp.md)
+- [ARDとAI Catalog：エージェント発見の信頼層](20261214_ard-ai-catalog.md)
+- [AAIF: 標準が成熟するまでの橋としてのAgent Skills](20261216_aaif-agent-skills-bridge.md)
+- [Anthropic: Sign in with Claude（ベータ）](20261216_anthropic-sign-in-with-claude.md)
+- [Agent Plugins 1.1](20261216_agent-plugins-1-1.md): hooksとツールプロファイルの標準化。決定論的チェックを持ち運べるが、導入時の信頼境界はクライアント任せ。
+- [MCP TypeScript SDK 2.6.0: 実験的EventsとTasks、Skills登録の変更](20261217_mcp-typescript-sdk-2-6-0.md)

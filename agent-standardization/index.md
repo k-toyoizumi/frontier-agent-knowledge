@@ -19,8 +19,16 @@ MCP、Agent Skills、AGENTS.md、A2A、Interoperable Context、OKFなど、エ�
 
 - [Postman Skills over MCP](20261211_postman-skills-over-mcp.md)
 
+- [MCP参照サーバーv2.8.0](20261211_mcp-servers-v2-8-0.md)
+
+- [ARDとAI Catalog：エージェント発見の信頼層](20261214_ard-ai-catalog.md)
+
 ## Reading order
 
 1. `summary.md` で統合見解を読む。
 2. 根拠が必要な場合は日付付き文書（`yyyymmdd_` 形式）へたどる。
 3. `status: deprecated` や `stale_after` 経過の文書は現在の根拠にしない。
+- [AAIF: 標準が成熟するまでの橋としてのAgent Skills](20261216_aaif-agent-skills-bridge.md)
+- [Anthropic: Sign in with Claude（ベータ）](20261216_anthropic-sign-in-with-claude.md)
+- [Agent Plugins 1.1](20261216_agent-plugins-1-1.md)
+- [MCP TypeScript SDK 2.6.0: 実験的EventsとTasks、Skills登録の変更](20261217_mcp-typescript-sdk-2-6-0.md)

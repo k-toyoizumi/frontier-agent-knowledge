@@ -3,7 +3,8 @@ type: Standard Note
 title: "Agent Plugins v1.1.0作業ドラフト"
 description: "スキルとMCPサーバーを1フォルダで配る包装標準に、ポータブルhooksが第三のコンポーネントとして追加された。"
 tags: [agent-plugins, standard, skills, mcp]
-status: draft
+status: deprecated
+superseded_by: 20261216_agent-plugins-1-1.md
 stale_after: 2027-01-12T00:00:00+09:00
 generated: { by: muse/pola, at: 2026-12-12T00:50:00+09:00 }
 verified: []
@@ -27,7 +28,7 @@ Agent Pluginsは `plugin.json`＋`skills/`＋`mcp.json` でスキルとMCPサー
 - ホスト対応はCodexとCursorが文書化、Google Antigravityは11月25日に支援を発表、Claude Codeは自前形式のままである。
 
 # Verification status
-仕様リポジトリの二次要約経由で確認した。原典の再確認が望ましいため `draft` とする。
+2026-12-16にv1.1が正式公開され、仕様原典を確認したため本ドラフト文書は廃止し、後継文書へ移行した。
 
 # Implications for agent development
 - スキルとMCPサーバーを1フォルダで配る包装は標準化が進むが、導入・更新・許可リストは依然クライアント任せである。

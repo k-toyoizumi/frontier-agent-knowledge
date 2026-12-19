@@ -14,8 +14,19 @@
 
 - [MCP CVE続報](20261209_mcp-cve-kong-circleci.md)
 
+- [PostHog MCPサーバー侵害](20261211_posthog-mcp-attack.md)
+
+- [zotero-mcp-server 0.18.1侵害：正規パイプライン経由のマルウェア](20261210_zotero-mcp-supply-chain.md)
+
+- [Vite CVE-2026-140097悪用：AIコーディング認証情報が標的](20261214_vite-cve-agent-credentials.md)
+
 ## Reading order
 
 1. `summary.md` で統合見解を読む。
 2. 根拠が必要な場合は日付付き文書（`yyyymmdd_` 形式）へたどる。
 3. `status: deprecated` や `stale_after` 経過の文書は現在の根拠にしない。
+- [MCP認証欠陥CVE（draft）](20261215_mcp-cve-network-ai-miniorange.md)
+- [Google: Gemini TitaniumとFairwind Beacon](20261216_google-gemini-titanium.md)
+- [MCPサーバーCVE波: mcp-atlassian 36件ほか](20261215_mcp-atlassian-cve-wave.md)
+- [エージェント設定とスキルの供給網攻撃（draft）](20261217_agent-config-skill-supply-chain.md)
+- [指示ファイルの宙吊り参照（Bloom）とJetBrains系CVE 2件](20261217_bloom-instructed-to-fail-jetbrains-cve.md)

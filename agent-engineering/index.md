@@ -13,8 +13,21 @@
 - [20261209_anthropic-multi-agent-governance](20261209_anthropic-multi-agent-governance.md)
 - [20261210_kimi-code-tower-mode](20261210_kimi-code-tower-mode.md)
 
+- [DeepSeek Harness 0.3.0系（draft）](20261212_deepseek-harness-0-3-0.md)
+- [Anthropic async tools GA](20261209_anthropic-async-tools.md)
+
+- [Google Geminiエージェント：継続会話と先回り支援](20261214_gemini-agent.md)
+
+- [Meta Code Proof For Everybody：Leanでコード証明を機械検証](20261214_meta-code-proof.md)
+
 ## Reading order
 
 1. `summary.md` で統合見解を読む。
 2. 根拠が必要な場合は日付付き文書（`yyyymmdd_` 形式）へたどる。
 3. `status: deprecated` や `stale_after` 経過の文書は現在の根拠にしない。
+- [Anthropicチーム拡大の実証](20261215_anthropic-scaling-agents.md)
+- [OpenAI Skydive](20261214_openai-skydive.md)
+- [Google Gemini 4科学事例](20261215_google-gemini-4-science.md)
+- [Anthropic Claude Codeベストプラクティス再考](20261217_anthropic-claude-code-best-practices.md)
+- [Anthropic Claude Conjectures](20261217_anthropic-claude-conjectures.md)
+- [Qwen Code v0.30.5/v0.30.6: 自発的PlanモードとPostToolUse出力差し替え](20261217_qwen-code-0-30-5.md)

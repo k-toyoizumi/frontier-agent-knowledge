@@ -22,3 +22,7 @@
 1. `summary.md` で統合見解を読む。
 2. 根拠が必要な場合は日付付き文書（`yyyymmdd_` 形式）へたどる。
 3. `status: deprecated` や `stale_after` 経過の文書は現在の根拠にしない。
+- [Anthropic専門家の判断研究](20261215_anthropic-agents-judgment-calls.md)
+- [Meta HackBench 1.2](20261214_meta-hackbench-1-2.md)
+- [Anthropic: 情報の能動的隠蔽（Active concealment）](20261215_anthropic-active-concealment.md)
+- [OpenAI: エージェント主導のAI研究への人間の監督を測る](20261218_openai-human-oversight-ai-research.md)

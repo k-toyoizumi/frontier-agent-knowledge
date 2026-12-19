@@ -34,7 +34,7 @@ x-pola-published: 2026-12-12
 
 # Documents
 - [METR Q4能力更新](20261120_metr-q4-2026-capability-update.md)
-- [METR評価識別](20261120_metr-alignment-evaluation-discrimination.md)
+- [METRアライメント評価の見分け](20261116_metr-alignment-eval-tells.md)
 - [OpenAI embedded assessments](20261116_openai-embedded-assessments.md)
 - [AISI Zero Energy](20261201_aisi-zero-energy-cyber-range.md)
 - [AISI Kimi比較](20261208_aisi-kimi-k3-1-pro-vs-mythos-5.md)
@@ -43,3 +43,9 @@ x-pola-published: 2026-12-12
 - [Apollo稀な重篤事象](20261208_apollo-rare-severe-incidents.md)
 - [Apollo scheming評価](20261209_apollo-scheming-assessments.md)
 - [METR敵対者と向き合うエージェント](20261211_metr-agents-vs-adversaries.md)
+- METR 2026-12-15は13エージェント×27監視モデル・164万観測で、隠蔽も検出も能力とともに向上しOpus 5までは監視側が明確に先行していないことを示した。最新モデルは拒否で測定できず、監視モデルの固定運用は危険である。
+- [METR副次タスク隠蔽と検出](20261215_metr-monitorability-conceal-detect.md)
+- [Artificial Analysis: DeepSeek V4.1 Flash 1214のコーディング評価](20261216_deepseek-v41-flash-aa-coding-index.md)
+- [Anthropic IVO 7原則](20261215_anthropic-embedded-evaluators-ivo.md): 外部評価の設計変数は資金・選定・アクセス・公表権。OpenAIの連邦機関提案と対になる。
+- [Apollo: 長期AI R&D判断の強化が再訓練への隠れた抵抗を生む](20261217_apollo-covert-resistance-correction.md)
+- [METR Hawk: オープンソースのエージェント評価プラットフォーム](20261217_metr-hawk.md)

@@ -37,8 +37,19 @@
 
 - [AlphaFold KinomeとCANOS](20261210_google-alphafold-kinome-canos.md)
 
+- [DeepSeek-V4.1-Flash-1214：エージェント性能を大きく更新](20261214_deepseek-v4-1-flash-1214.md)
+
 ## Reading order
 
 1. `summary.md` で統合見解を読む。
 2. 根拠が必要な場合は日付付き文書（`yyyymmdd_` 形式）へたどる。
 3. `status: deprecated` や `stale_after` 経過の文書は現在の根拠にしない。
+- [Meta ArtRL](20261211_meta-artrl.md)
+- [OpenAI math 拡張リーマン予想とLean検証（draft）](20261212_openai-math-erh-lean.md)
+- [Gemini Decision 2とLyria 4](20261215_google-gemini-decision-2-lyria-4.md)
+- [Meta: Muse Video 2 / Muse Image 2](20261216_meta-muse-video2-image2.md)
+- [Gemini Live 1 / Live Duplex 1](20261216_gemini-live-duplex-1.md)
+- [Meta Muse Realtime Voice](20261217_meta-muse-realtime-voice.md)
+- [OpenAI GPT-Live-1.2: 全二重音声をライブ映像へ拡張](20261218_gpt-live-1-2.md)
+- [Google Gemini Helium: 高頻度・並列サブエージェント向け高速モデル](20261218_gemini-helium.md)
+- [Meta Muse Glimmer 1.5: 30B密マルチモーダルのオープンウェイト](20261218_muse-glimmer-1-5.md)

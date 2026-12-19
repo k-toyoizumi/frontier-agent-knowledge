@@ -27,11 +27,15 @@ x-pola-published: 2026-12-12
 | 開いた重み | Gemma系 | Spark Open、Glimmer | V4系MIT | K3系 | 35B-A3B |
 | 効率の核 | 階層化、判定分離 | 蒸留、端末内 | FP4 QAT、KV削減 | Gated DSA、同時RL | n-gram埋め込み、MoE |
 
+- 2026-12-14、DeepSeek-V4.1-Flash-1214（MIT、1M文脈）がエージェント系ベンチマークを大幅更新した。条件の違い（ハーネス、オフライン部分集合、引用値）を含む自社評価である。
+
 # Open questions
 - Kimi K3.1 Proの技術レポート原典と日付の確定。
 - Qwen4オープンウェイトの他サイズと、Qwen4-Maxの技術開示範囲。
 - DeepSeek V4技術論文の原典確認と、V4.1 Proの公式発表の有無。
 - Llama 5技術レポートの公式確認（二次情報のみで未収録）。
+
+- Meta ArtRL（2026-12-11）は報酬分散ゼロの課題をエージェントが書き換えて難易度を保つRL手法で、Terminal-Bench 2.1で固定課題RL比1.7〜2.0倍の改善幅を著者が主張する（自己評価、[ArtRL](20261211_meta-artrl.md)）。OpenAI mathの12月12日追加分は拡張リーマン予想等の主張にLean形式化を付け、外部カーネル再検証の全通過が報じられるが、定式化の忠実性は未検証である（draft、[OpenAI math](20261212_openai-math-erh-lean.md)）。
 
 # Documents
 - [Gemini 4 Hydrogen](20261112_gemini-4-hydrogen.md)
@@ -59,3 +63,14 @@ x-pola-published: 2026-12-12
 - [Meta脳モデル](20261210_meta-brain-models.md)
 - [TorchTitan×Vera Rubin](20261210_meta-torchtitan-vera-rubin.md)
 - [AlphaFold KinomeとCANOS](20261210_google-alphafold-kinome-canos.md)
+- [Meta ArtRL](20261211_meta-artrl.md)
+- [OpenAI math 拡張リーマン予想](20261212_openai-math-erh-lean.md)
+- [DeepSeek-V4.1-Flash-1214：エージェント性能を大きく更新](20261214_deepseek-v4-1-flash-1214.md)
+- Google 2026-12-15のGemini Decision 2は判定専用モデルで監視・分類の専用化を安く速くする。Lyria 4は編集単位とSynthID透かしを備える。
+- [Gemini Decision 2とLyria 4](20261215_google-gemini-decision-2-lyria-4.md)
+- [Meta: Muse Video 2 / Muse Image 2](20261216_meta-muse-video2-image2.md)
+- [Gemini Live 1 / Live Duplex 1](20261216_gemini-live-duplex-1.md): 全二重の音声・映像対話と本番音声エージェント。設計単位がターンから連続ストリームへ移る。
+- [Meta Muse Realtime Voice](20261217_meta-muse-realtime-voice.md): 音声層と推論層を分け、会話中に非同期委任する方式。
+- [OpenAI GPT-Live-1.2: 全二重音声をライブ映像へ拡張](20261218_gpt-live-1-2.md)
+- [Google Gemini Helium: 高頻度・並列サブエージェント向け高速モデル](20261218_gemini-helium.md)
+- [Meta Muse Glimmer 1.5: 30B密マルチモーダルのオープンウェイト](20261218_muse-glimmer-1-5.md)

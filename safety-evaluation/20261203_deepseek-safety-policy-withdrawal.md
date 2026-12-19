@@ -28,7 +28,7 @@ DeepSeekは2026年12月3日に「AI Systemic Risk Management Policy Summary」�
 - 方針自体の撤回か、要約の取り下げかは不明である。12月6日時点でTransparency CenterにはV4とV3.2のモデルカードのみが残る。
 
 # Verification status
-原典が取得不可のため二次報道に基づく。公式の再公開や説明を確認するまで `draft` とする。
+2026-12-17に再検索したが原典は確認不能のままである。確認した範囲: DeepSeek公式サイト・Transparency Centerの再公開、原典PDF、公式説明。二次報道の一致点では、12月4日にバナーが消え、原典PDFはHTTP 403（AccessDenied）を返し、公式説明はない。Wayback Machineには12月3〜4日のアーカイブが残ると報じられるが、公式原典ではないため、本書は二次情報の合意として固定し、公式の再公開や説明が出るまで `draft` を維持する。
 
 # Implications for agent development
 - 将来のDeepSeek最上位モデルがダウンロード可能とは限らなくなった。依存する配備は代替経路を持つべきである。

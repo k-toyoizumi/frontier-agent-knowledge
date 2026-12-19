@@ -37,4 +37,4 @@ Meta FAIRと大学の共同研究Mini-Frontier-Lab（2026年12月6日）は、�
 - [開発環境ベースライン](../dev-environment/20261212_dev-environment-baseline-v1.md)
 
 # Citations
-- Zhu et al., "Mini-Frontier-Lab", arXiv:2612.17333, 2026-12.
+- Zhu et al., "Mini-Frontier-Lab", arXiv:2612.17333（投稿2026-12-10 18:59 UTC＝12月11日03:59 JST。2026-12-13に投稿日を確認、内容は本書の既収録範囲と同一）。 https://arxiv.org/abs/2612.17333

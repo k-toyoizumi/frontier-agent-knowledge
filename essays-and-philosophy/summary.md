@@ -50,6 +50,8 @@ x-pola-published: 2026-12-12
 - インタビュー発言は一次だが、媒体の編集を経ている。元責任者の個人エッセイ（林俊旸、LeCun）は当事者の一次証言として価値が高いが、会社の現行方針とは区別する。
 - 思想文書の主張は、技術レポートと外部評価で検証してから設計判断に使う。
 
+- 2026-12-13、Amodeiが60 Minutesで「育てるもので中身は分からない」「速度は人間が追える範囲へ」と語った（インタビュー、draft）。Model 7リスク更新と併せて速度への態度の材料になる。
+
 # Open questions
 - Hassabisの単独公式エッセイの有無（現状はインタビューと研究エッセイに分散）。
 - Personal Superintelligence一次ページの直接確認と、Zuckerberg 2026年続編エッセイの一次確認。
@@ -92,3 +94,8 @@ x-pola-published: 2026-12-12
 - [METR時間地平線](20250319_metr-time-horizons-philosophy.md)
 - [UK AISI評価へのアプローチ](20240201_aisi-evaluation-approach.md)
 - [再帰的自己改善WP](20261210_anthropic-rsi-working-paper.md)
+- [Amodei「60 Minutes」インタビュー：作り方は分かっても中身は分からない](20261213_amodei-60-minutes.md)
+- OpenAI 2026-12-14の公式エッセイは完全な再帰的自己改善を追求しないと明言し、理解可能性への投資と人間の説明責任を約束した。閾値と外部検証は未提示。
+- [OpenAI人間の理解の保持](20261214_openai-preserving-human-understanding.md)
+- [OpenAI: 人間の制御の速度で進む（Advancing at the Pace of Human Control）](20261215_openai-advancing-pace-human-control.md)
+- [OpenAI Public Benefit Impact Report 2026](20261217_openai-pbc-impact-report-2026.md)

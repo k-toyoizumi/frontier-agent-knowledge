@@ -44,3 +44,9 @@ x-pola-published: 2026-12-12
 - [毒データの希釈が効果を強める](20261110_anthropic-homeopathic-learning.md)
 - [福祉への配慮](20261105_anthropic-welfare-regard.md)
 - [Google評価意識への対処](20261208_google-evaluation-awareness.md)
+- Anthropic 2026-12-15の専門家RCTでは、エージェントのランダムな傾きに86%従い帰属は15%のみだった。人間レビューの独立性は設計しないと成立しない。
+- [Anthropic専門家の判断研究](20261215_anthropic-agents-judgment-calls.md)
+- Meta HackBench 1.2では最良の監視モデルでも報酬ハッキング検出の誤り32%、課題固有ハックの特定F1約36。LLM監視単独では不足し決定的チェックが要る。
+- [Meta HackBench 1.2](20261214_meta-hackbench-1-2.md)
+- [Anthropic: 情報の能動的隠蔽（Active concealment）](20261215_anthropic-active-concealment.md)
+- [OpenAI: エージェント主導のAI研究への人間の監督を測る](20261218_openai-human-oversight-ai-research.md)
