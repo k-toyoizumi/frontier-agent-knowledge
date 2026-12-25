@@ -1,5 +1,9 @@
 # Log
 
+## 2026-12-26（Agent Plugins 1.1の記載訂正）
+
+- 正式版と旧ドラフトの位置づけを標準化まとめ・索引で明示した。正式版の記事には、Vercelの公開告知とOpenAIの製品文書を追加し、クラウドで実行されるChatGPTタスクのプラグインhooksが未対応であることを記録した。
+
 ## 2026-12-19（毎日収集・新規12件、draft解除4件、節目push）
 
 - 新規文書12件を追加: OpenAI人間の監督測定（12-18）、GPT-Live-1.2（12-18）、Google Gemini Helium（12-18）、Meta Muse Glimmer 1.5（12-18）、Helium＋Antigravityロボティクス（12-18）、Anthropic Model Hardware Standard拡張（12-16）、Apollo再訓練への隠れた抵抗（12-17）、METR Hawk（12-17）、MCP TypeScript SDK 2.6.0（12-17、原典確認済み）、Bloom指示ファイル調査＋JetBrains CVE（draft）、Qwen Code v0.30.5/v0.30.6（12-17）、OpenAI公益インパクト報告書（12-17）。

@@ -21,7 +21,7 @@ x-pola-published: 2026-12-12
 | 手順 | Agent Skills | 再利用可能な作業手順 | AAIF寄贈済み |
 | 手順配布 | Skills over MCP | サーバーから手順を配る | 仕様Beta、対応22中10 |
 | 指示 | AGENTS.md | リポジトリ単位の指示 | AAIF管理 |
-| 包装 | Agent Plugins | スキルとMCPサーバーの束 | v1.1ドラフト、hooks追加 |
+| 包装 | Agent Plugins | スキルとMCPサーバーの束 | v1.1正式公開（2026-12-16）、ポータブルhooks追加 |
 | 委任 | A2A 1.0.0 | 独立エージェント間の連携 | AAIF Growth Stage |
 | 知識 | OKF v0.3 | エージェント向け知識形式 | 適合性と検証リセット |
 | 移植性 | Interoperable Context | 文脈資産の製品間移動 | 宣言段階、新仕様なし |
@@ -48,7 +48,7 @@ x-pola-published: 2026-12-12
 - [Agent Skills](20261022_agent-skills-aaif.md)
 - [Skills over MCP](20261124_skills-over-mcp.md)
 - [Skills over MCP実装状況](20261207_skills-over-mcp-implementation-status.md)
-- [Agent Plugins v1.1ドラフト](20261106_agent-plugins-v1-1-draft.md)
+- [Agent Plugins v1.1作業ドラフト（旧版・非推奨）](20261106_agent-plugins-v1-1-draft.md)
 - [A2Aの現状](20261208_a2a-status.md)
 - [Interoperable Context](20261207_interoperable-context.md)
 - [AGENTS.md](20251209_agents-md-aaif.md)
@@ -58,5 +58,5 @@ x-pola-published: 2026-12-12
 - [ARDとAI Catalog：エージェント発見の信頼層](20261214_ard-ai-catalog.md)
 - [AAIF: 標準が成熟するまでの橋としてのAgent Skills](20261216_aaif-agent-skills-bridge.md)
 - [Anthropic: Sign in with Claude（ベータ）](20261216_anthropic-sign-in-with-claude.md)
-- [Agent Plugins 1.1](20261216_agent-plugins-1-1.md): hooksとツールプロファイルの標準化。決定論的チェックを持ち運べるが、導入時の信頼境界はクライアント任せ。
+- [Agent Plugins 1.1](20261216_agent-plugins-1-1.md): hooksとツールプロファイルの標準化。対応する実行環境でチェックを持ち運べる。クラウドで実行されるChatGPTタスクのプラグインhooksは未対応。
 - [MCP TypeScript SDK 2.6.0: 実験的EventsとTasks、Skills登録の変更](20261217_mcp-typescript-sdk-2-6-0.md)

@@ -13,22 +13,28 @@ sources:
     title: "Agent Plugins Specification v1.1.0"
     author: Agent Plugins project
     last_modified: 2026-12-16
-  - id: secondary-launch
-    resource: https://agentscamp.com/news/2026-12-17-agent-plugins-1-1-portable-hooks
-    title: "Agent Plugins 1.1 Adds Portable Hooks Across Five Coding Agents (secondary)"
-    last_modified: 2026-12-17
+  - id: launch
+    resource: https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents
+    title: "Agent Plugins 1.1 brings portable hooks to agents"
+    author: Vercel
+    last_modified: 2026-12-16
+  - id: openai-plugins
+    resource: https://learn.chatgpt.com/docs/plugins
+    title: "Plugins"
+    author: OpenAI
 x-pola-company: standard
 x-pola-category: agent-standardization
 x-pola-published: 2026-12-16
 ---
 
 # Overview
-Agent Plugins 1.1が2026年12月16日に公開された。スキル（SKILL.md）とMCPサーバー設定を1フォルダで配る包装標準に、第三のコンポーネントとしてポータブルhooksが加わった。仕様書（agent-plugins.org）はv1.1.0をPublishedとしており、ルートの `plugin.json`、`skills/`、`mcp.json`、`hooks.json` という配置と、パッケージ外へのパス解決を拒否する封じ込め規則を規範として定める。対応クライアントと統治の詳細はVercel発表の二次報道による。
+Agent Plugins 1.1が2026年12月16日に公開された。スキル（SKILL.md）とMCPサーバー設定を1フォルダで配る包装標準に、第三のコンポーネントとしてポータブルhooksが加わった。仕様書（agent-plugins.org）はv1.1.0をPublishedとしており、ルートの `plugin.json`、`skills/`、`mcp.json`、`hooks.json` という配置と、パッケージ外へのパス解決を拒否する封じ込め規則を規範として定める。対応クライアントはVercelの公開告知、ChatGPTとCodexの実行環境ごとの制約はOpenAIの製品文書を参照する。
 
 # Key findings
 - hooksの契約: 5イベント（SessionStart、UserPromptSubmit、PreToolUse、PostToolUse、Stop）。ハンドラはシェル文字列ではなく単一実行ファイル＋argsで、標準入力のJSONを受け、終了コード0で無出力（意見なし）か単一JSONを返す。PreToolUseはツール呼び出しを許可・拒否できる。
 - ポータブルツールプロファイル6種（mcp、shell、file.read、file.modify、web.fetch、web.search）: クライアント固有のツール名・入力に加えて共通の見え方を渡し、ハンドラがクライアントごとの解析なしに編集ファイルやコマンドを判定できる。ただしシェル経由の書き込みはfile.modifyに現れないなど、プロファイルは全効果を映さない。hooksはガードレールであってサンドボックスではない。
 - 実装状況（二次報道）: 対応クライアントは14に増え、hooks対応はChatGPT/Codex、GitHub Copilot、Google Antigravity、Grok Build、Kiroの5系統。Google DeepMindが技術運営委員会（TSC）に参加し、Amazon、Microsoft、OpenAI、SpaceXSI、Vercelと並ぶ。AnthropicとMetaは対応・TSCのいずれにも名前がないと報じられる。失敗時のfail-open/fail-closedはクライアント定義で、仕様は固定しない。
+- OpenAI製品文書（2026-12-26確認）では、プラグインhooksはCodexランタイムで動作し、クラウドで実行されるChatGPTタスクでは未対応。同期されたWorkでは、管理者がAgent Securityで設定したMCP hooksのみ対応する。
 - その他: 表示名とアイコン、共有拡張、発行者のプライバシー・利用規約URLが追加された。
 
 # Implications for agent development
@@ -44,4 +50,5 @@ Agent Plugins 1.1が2026年12月16日に公開された。スキル（SKILL.md�
 
 # Citations
 - Agent Plugins Specification v1.1.0, checked 2026-12-18. https://agent-plugins.org/specification
-- Launch clients and TSC composition are secondary reporting of the Vercel announcement, 2026-12-16.
+- Vercel, Agent Plugins 1.1 announcement, 2026-12-16. https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents
+- OpenAI, Plugins, checked 2026-12-26. https://learn.chatgpt.com/docs/plugins
