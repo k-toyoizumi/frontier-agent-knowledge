@@ -10,7 +10,7 @@ MCP、Agent Skills、AGENTS.md、A2A、Interoperable Context、OKFなど、エ�
 - [20261014_mcp-sep-3398-release-calendar](20261014_mcp-sep-3398-release-calendar.md)
 - [20261022_aaif-open-responses-openenv-opensandbox](20261022_aaif-open-responses-openenv-opensandbox.md)
 - [20261022_agent-skills-aaif](20261022_agent-skills-aaif.md)
-- [20261106_agent-plugins-v1-1-draft](20261106_agent-plugins-v1-1-draft.md)
+- [Agent Plugins v1.1作業ドラフト（旧版・非推奨）](20261106_agent-plugins-v1-1-draft.md)
 - [20261118_okf-v0-3](20261118_okf-v0-3.md)
 - [20261124_skills-over-mcp](20261124_skills-over-mcp.md)
 - [20261207_interoperable-context](20261207_interoperable-context.md)
