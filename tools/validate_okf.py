@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Validate OKF structure of frontier-agent-knowledge.
 
-Errors (exit 1): missing type, missing category summary/index, broken
-relative links, summary coverage gaps, superseded_by target missing.
+Errors (exit 1): missing type, dated doc without status, missing category
+summary/index, broken relative links, summary coverage gaps,
+superseded_by target missing.
 Warnings (exit 0): draft documents, stale_after passed, draft without a
 verification note, dated docs missing sources.
 """
@@ -61,6 +62,8 @@ def main():
                     errors.append(f"{rel}: superseded_by target missing")
             if re.match(r"^\d{8}_", base) and "sources:" not in fm:
                 warnings.append(f"{rel}: dated doc without sources")
+            if re.match(r"^\d{8}_", base) and not status:
+                errors.append(f"{rel}: dated doc without status")
         for m in re.finditer(r"\]\(([^)]+)\)", text):
             u = m.group(1)
             if u.startswith(("http://", "https://", "#")):

@@ -37,6 +37,8 @@ x-pola-published: 2026-12-12
 - メモリと会話履歴は移植性約束の対象外であり、長期記憶は自前設計が残る。
 - AAIFの中立ガバナンスはAPIスキーマ（Open Responses）、RL環境（OpenEnv）、サンドボックス（OpenSandbox）へ広がっている。
 
+- 2026-12-18、MCP Python SDK 2.4.0がOAuthクライアントを内蔵し、サーバーからのAgent Skills公開（SHA-256検証、暫定API）を追加した。仕様改訂ではなく実装進展（[Python SDK 2.4.0](20261218_mcp-python-sdk-2-4-0.md)）。
+
 # Open questions
 - Interoperable Contextのワーキンググループが最初に拡張する標準と適合性テスト。
 - Skills over MCPのホスト実装範囲と、スキルレジストリの信頼モデル。
@@ -60,3 +62,4 @@ x-pola-published: 2026-12-12
 - [Anthropic: Sign in with Claude（ベータ）](20261216_anthropic-sign-in-with-claude.md)
 - [Agent Plugins 1.1](20261216_agent-plugins-1-1.md): hooksとツールプロファイルの標準化。決定論的チェックを持ち運べるが、導入時の信頼境界はクライアント任せ。
 - [MCP TypeScript SDK 2.6.0: 実験的EventsとTasks、Skills登録の変更](20261217_mcp-typescript-sdk-2-6-0.md)
+- [Skills over MCPがClaude CodeでGA](20261218_skills-over-mcp-ga.md)

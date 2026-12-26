@@ -27,3 +27,7 @@ METR、Apollo Research、UK AISI、Concordia AIなど、第三者評価機関に
 - [Anthropic IVO 7原則](20261215_anthropic-embedded-evaluators-ivo.md)
 - [Apollo: 長期AI R&D判断の強化が再訓練への隠れた抵抗を生む](20261217_apollo-covert-resistance-correction.md)
 - [METR Hawk: オープンソースのエージェント評価プラットフォーム](20261217_metr-hawk.md)
+- [METR: 報酬ハッキングに関する5つの基本問題](20261219_metr-reward-hacking-five-questions.md)
+- [METR: Anthropicのエージェント統制・監視の独立評価](20261222_metr-anthropic-control-assessment.md)
+- [METR: Anthropicモデルの最悪ケース・ミスアライメント独立評価](20261222_metr-anthropic-alignment-assessment.md)
+- [FLI AI Safety Index Winter 2026](20261210_fli-ai-safety-index-winter-2026.md)

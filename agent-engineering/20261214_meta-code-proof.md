@@ -3,7 +3,7 @@ type: Research Note
 title: "Meta Code Proof For Everybody：Leanでコード証明を機械検証"
 description: "2026-12-14発表。Hoare論理をLeanへ埋め込むLHL、ProofCert、code-proofスキルを公開。証明は仕様と意味論の範囲でのみ有効。"
 tags: [meta, formal-verification, lean, hoare-logic, skill]
-status: draft
+status: stable
 stale_after: 2027-01-15T00:00:00+09:00
 generated: { by: muse/pola, at: 2026-12-15T08:35:00+09:00 }
 verified: []
@@ -28,7 +28,7 @@ Metaは2026年12月14日、「Code Proof For Everybody」を発表した。AIが
 - 限界の明記: 証明は形式意味論と仕様の範囲でのみ有効で、意味論・仕様自体の誤りは人間レビューとテストが要る。
 
 # Verification status
-draft。Meta公式ブログの検索スニペットと二次報道で確認したが、原典ページ全文の取得に失敗した（取得経路のブロック）。数値とリポジトリ構成は原典再確認待ち。
+2026-12-23にMeta公式ブログ原典全文を取得してdraft解除。LHL、Cert/Flight/Breeze、Apache 2.4.51の証明範囲、Flightの約62k行C++→約252k行Leanと重大バグ発見、code-proofスキル公開はいずれも原典で確認した。
 
 # Implications for agent development
 - 生成と検証を分ける設計（LLMが候補、決定的な検証器が判定）は、コード生成だけでなく設定変更や要約の忠実性検証にも転用できる。

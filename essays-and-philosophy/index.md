@@ -53,3 +53,6 @@
 - [OpenAI人間の理解の保持](20261214_openai-preserving-human-understanding.md)
 - [OpenAI: 人間の制御の速度で進む（Advancing at the Pace of Human Control）](20261215_openai-advancing-pace-human-control.md)
 - [OpenAI Public Benefit Impact Report 2026](20261217_openai-pbc-impact-report-2026.md)
+- [Neel Nanda辞任とMETR移籍（draft）](20261218_neel-nanda-resignation-metr.md)
+- [Claude憲章v2: マルチエージェント規範と無許可内部告発の禁止](20261221_claude-constitution-v2.md)
+- [Altman: 連邦機関によるフロンティアAI規制の提案（2026-12-23）](20261223_altman-federal-agency-proposal.md)

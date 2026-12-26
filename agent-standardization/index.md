@@ -32,3 +32,5 @@ MCP、Agent Skills、AGENTS.md、A2A、Interoperable Context、OKFなど、エ�
 - [Anthropic: Sign in with Claude（ベータ）](20261216_anthropic-sign-in-with-claude.md)
 - [Agent Plugins 1.1](20261216_agent-plugins-1-1.md)
 - [MCP TypeScript SDK 2.6.0: 実験的EventsとTasks、Skills登録の変更](20261217_mcp-typescript-sdk-2-6-0.md)
+- [MCP Python SDK 2.4.0](20261218_mcp-python-sdk-2-4-0.md)
+- [Skills over MCPがClaude CodeでGA](20261218_skills-over-mcp-ga.md)

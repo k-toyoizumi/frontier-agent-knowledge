@@ -74,3 +74,10 @@ x-pola-published: 2026-12-12
 - [OpenAI GPT-Live-1.2: 全二重音声をライブ映像へ拡張](20261218_gpt-live-1-2.md)
 - [Google Gemini Helium: 高頻度・並列サブエージェント向け高速モデル](20261218_gemini-helium.md)
 - [Meta Muse Glimmer 1.5: 30B密マルチモーダルのオープンウェイト](20261218_muse-glimmer-1-5.md)
+- [DeepSeek 3FS vnext: 約100PiBのKVキャッシュ基盤](20261219_deepseek-3fs-vnext.md)
+- [Google EmbeddingGemma for Biomedicine](20261217_embeddinggemma-biomedicine.md)
+- [Claude Opus 5.6 / Sonnet 5.6と276ページのシステムカード](20261221_claude-opus-sonnet-5-6.md)
+- [OpenAI VoyagerとGPT-Ada: 審査制のフロンティア早期アクセス](20261221_openai-voyager-gpt-ada.md)
+- [Google AI & Economy ATLAS 2.0: 6,000万件の利用分析](20261221_google-atlas-2.md)
+- [Moonshot AI Kimi K3.2 Flash](20261222_kimi-k3-2-flash.md): 1M文脈・画像動画入力の高速低価格モデル。APIと重みは数週間後、範囲逸脱を限界として明記。
+- [Google Gemini Helium for cyber: Fairwind承認アカウントへ開放](20261223_gemini-helium-for-cyber.md)

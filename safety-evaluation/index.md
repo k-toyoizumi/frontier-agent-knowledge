@@ -30,3 +30,7 @@
 1. `summary.md` で統合見解を読む。
 2. 根拠が必要な場合は日付付き文書（`yyyymmdd_` 形式）へたどる。
 3. `status: deprecated` や `stale_after` 経過の文書は現在の根拠にしない。
+- [Anthropic: AI研究セーフガード拡大](20261218_anthropic-expanding-safeguards-ai-research.md)
+- [GPT-6.2 CyberとDaybreak: 審査制サイバーモデル](20261221_gpt-6-2-cyber-daybreak.md)
+- [OpenAI: 安全ケースの運用更新とIM2事例公開](20261222_openai-safety-cases-update.md)
+- [OpenAI Sound: 音生成モデルとシステムカード](20261223_openai-sound-system-card.md)

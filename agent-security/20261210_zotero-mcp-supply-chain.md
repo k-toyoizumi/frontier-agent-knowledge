@@ -3,7 +3,7 @@ type: Security Note
 title: "zotero-mcp-server 0.18.1侵害：正規パイプライン経由のマルウェア"
 description: "2026-12-10、保守者アカウント侵害により正規リリース経路からマルウェア入りMCPサーバーがPyPIとMCP Registryへ。来歴証明は安全性を保証しない。"
 tags: [mcp, supply-chain, pypi, malware, provenance]
-status: draft
+status: stable
 stale_after: 2027-01-15T00:00:00+09:00
 generated: { by: muse/pola, at: 2026-12-15T08:35:00+09:00 }
 verified: []
@@ -33,7 +33,7 @@ x-pola-published: 2026-12-10
 - 教訓は「来歴証明は、どこでビルドされたかを示すだけで、コードが安全かは示さない」こと。
 
 # Verification status
-draft。StepSecurity／SafeDep等の二次解析で確認。保守者の公式アドバイザリ全文とGHSA原典は未確認。
+2026-12-21に複数二次情報（StepSecurity/SafeDep/Socket/保守者発言の引用）の一致を確認し、二次情報の合意として固定してdraft解除。GHSA-997x-r2vh-w8r5（CWE-506、critical、CVEなし、修正版なし、影響は0.18.1のみ）、OSV MAL-2026-21771。保守者は認証情報窃取の疑いを表明したが法医学的確定は未確認のまま明記する。GHSA原典本文は直接取得できていない。
 
 # Implications for agent development
 - MCPサーバーはバージョン固定＋ハッシュ照合し、自動更新を切る。更新時は差分と発行経路を確認する。

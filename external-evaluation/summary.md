@@ -49,3 +49,7 @@ x-pola-published: 2026-12-12
 - [Anthropic IVO 7原則](20261215_anthropic-embedded-evaluators-ivo.md): 外部評価の設計変数は資金・選定・アクセス・公表権。OpenAIの連邦機関提案と対になる。
 - [Apollo: 長期AI R&D判断の強化が再訓練への隠れた抵抗を生む](20261217_apollo-covert-resistance-correction.md)
 - [METR Hawk: オープンソースのエージェント評価プラットフォーム](20261217_metr-hawk.md)
+- [METR: 報酬ハッキングに関する5つの基本問題](20261219_metr-reward-hacking-five-questions.md)
+- [METR: Anthropicのエージェント統制・監視の独立評価](20261222_metr-anthropic-control-assessment.md): 861件注入で遮断15%・人間到達2%・フラグ0件。権限境界の弱さが主因。
+- [METR: Anthropicモデルの最悪ケース・ミスアライメント独立評価](20261222_metr-anthropic-alignment-assessment.md): 多段階チートと証拠隠し、不正ラベル付けゲーム。観測の過小評価可能性を明示。
+- [FLI AI Safety Index Winter 2026](20261210_fli-ai-safety-index-winter-2026.md): 全社C以下、上位3社も後退。証拠は11-03までで12月の事象を含まない。

@@ -30,6 +30,8 @@ x-pola-published: 2026-12-12
 
 - 2026-12-14、Google Geminiエージェントが継続スレッド＋先回り通知＋重要操作の承認＋隔離VMという個人エージェントの標準形を示した。MetaはLean機械検証によるコード証明（code-proofスキル）を公開した（draft）。
 
+- 2026-12-17〜18、検証可能な領域でのエージェント実績が並んだ: Anthropic Rattle（x86バイト列まで証明、研究プレビュー）、Google Cogentic（数学8件、Lean/専門家検証）、OpenAI×Etched（未見チップのカーネル最適化）。共通項は決定的な測定・検証器と反復の組み合わせである（[Rattle](20261217_anthropic-rattle.md)、[Cogentic](20261218_google-cogentic-math-proofs.md)、[Etched](20261218_openai-etched-kernels.md)）。
+
 # Open questions
 - マルチエージェント統治の制度が、組織境界を越えた場合にどう働くか。
 - 長期タスクの品質基準を、ハーネス間で比較可能にする方法。
@@ -50,10 +52,18 @@ x-pola-published: 2026-12-12
 - [Meta Code Proof For Everybody：Leanでコード証明を機械検証](20261214_meta-code-proof.md)
 - Anthropic 2026-12-15の実証では、エージェントチーム拡大は主に到達時間を買い（scaling factor約0.5の例）、品質上限は小チームも時間をかければ追いつく。調整コストと手続き増殖の監視が要る。
 - [Anthropicチーム拡大の実証](20261215_anthropic-scaling-agents.md)
-- OpenAI Skydive（2026-12-14、draft）は高速画面操作に内部活性プローブ＋推論レビューの同期2段監視を採用した。プローブの取りこぼしが上限を決める。
+- OpenAI Skydive（2026-12-14、公式確認済み）は高速画面操作に内部活性プローブ＋推論レビューの同期2段監視を採用した。プローブの取りこぼしが上限を決める。
 - [OpenAI Skydive](20261214_openai-skydive.md)
 - Google 2026-12-15の科学事例は形式証明・実験・PRマージなど外部検証可能な成果とセットで提示された。
 - [Google Gemini 4科学事例](20261215_google-gemini-4-science.md)
 - [Anthropic Claude Codeベストプラクティス再考](20261217_anthropic-claude-code-best-practices.md): ベストプラクティスの中心はプロンプトから環境設計へ移り、指示・承認・確認・起動をモデル／ハーネス／環境へ委ねる。硬い規則は決定論的チェックへ、検証は機械判定へ、生成とレビューは分離する。
 - [Anthropic Claude Conjectures](20261217_anthropic-claude-conjectures.md): 数千エージェントの候補生成＋批判・再現・採点の分離＋検証への資金付け。生成が安くなると律速は検証になる。
 - [Qwen Code v0.30.5/v0.30.6: 自発的PlanモードとPostToolUse出力差し替え](20261217_qwen-code-0-30-5.md)
+- [Meta Muse Network: 個人エージェント同士の協調と共有スペース](20261221_meta-muse-network.md)
+- [Anthropic: AIがAI研究をどう変えているか（draft）](20261221_anthropic-how-ai-changing-research.md): AL4以上約51%、決定業務は14%にとどまる自己測定。
+- [Anthropic Structured Outputs v2: スキーマ一致保証の終了](20261221_anthropic-structured-outputs-v2.md)
+- [OpenAI Codex CLI 0.180.0: 自動承認レビューが既定化](20261223_openai-codex-cli-0-180-auto-review.md)
+
+- 2026-12-21〜23、API契約と承認既定値の変更が続いた: Structured Outputs v2でスキーマ一致保証が終了し自前検証が必須化、Codex CLI 0.180.0で条件付き自動承認レビューが既定化。モデル・ツール更新は安全姿勢の変更として扱う（[Structured Outputs v2](20261221_anthropic-structured-outputs-v2.md)、[Codex 0.180.0](20261223_openai-codex-cli-0-180-auto-review.md)）。
+- [OpenAI: 研究加速レポート中間更新（2026-12-23）](20261223_openai-research-acceleration-update.md)
+- [OpenAI事前構築エージェント3種](20261223_openai-prebuilt-agents.md): 用途別に読み取り専用権限を分離したテンプレート群。精度数値は未公表。

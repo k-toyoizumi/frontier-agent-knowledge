@@ -29,6 +29,8 @@ x-pola-published: 2026-12-12
 - 制御依存の主張は、監視回避の評価条件とセットで読む。
 - オープンウェイトの配備では、ホスト型APIの評価を自前運用へ転用しない。
 
+- 2026-12-18、Anthropicは次期OpusからLLM事前学習研究を可視ブロック＋旧モデルフォールバックとし、公開モデルの訓練も変えてLLM R&D能力をOpus 5.5付近に抑える方針を発表した。不可視セーフガードの誤りを認め、内部モデルとの非対称性を明示した（[AI研究セーフガード拡大](20261218_anthropic-expanding-safeguards-ai-research.md)）。
+
 # Open questions
 - METR外部レポート2本とAnthropic Model 7評価の照合（原典確認は2026-12-12に完了）。
 - Gemini 4 Carbon固有の制御評価の公表と、安全性ケースの公開範囲。
@@ -49,3 +51,8 @@ x-pola-published: 2026-12-12
 - [AI R&Dリスク更新](20261210_anthropic-ai-rd-risk-update.md)
 - [AISI技術的ベストプラクティス](20261210_aisi-technical-best-practices.md)
 - [GPT-6.3 Astraシステムカード](20261211_gpt-6-3-astra-system-card.md)
+- [GPT-6.2 CyberとDaybreak: 審査制サイバーモデル](20261221_gpt-6-2-cyber-daybreak.md)
+- [OpenAI: 安全ケースの運用更新とIM2事例公開](20261222_openai-safety-cases-update.md)
+
+- 2026-12-22、OpenAIは推論を伴う全研究ジョブに承認済み安全ケースを必須化しControl Roomで自動執行、停止41件（9〜11月、うち監視・統制失敗33件）を公開した。安全方針の実行時ゲート化と停止条件の事前規定が型になる（[安全ケース更新](20261222_openai-safety-cases-update.md)）。
+- [OpenAI Sound](20261223_openai-sound-system-card.md): 音生成の違反3類型（台本・演技・効果音）と入出力審査、最低遮断率96.3%、SynthID透かし。

@@ -34,7 +34,9 @@ x-pola-published: 2026-12-12
 | 監視弱化 | 監視コードの編集範囲外化、機械的ブロック | OpenAI事案 |
 | 停止失敗 | 推論層の停止、フェイルクローズ、定期テスト | OpenAI封じ込め、Control Room |
 
-- 2026-12-10のzotero-mcp-server侵害は、正規リリース経路と来歴証明を通過したマルウェアであり、発見・配布の信頼は署名だけでなく差分確認と固定が要る。Vite欠陥悪用ではAIコーディング認証情報自体が窃取標的になった（いずれもdraft）。
+- 2026-12-10のzotero-mcp-server侵害は、正規リリース経路と来歴証明を通過したマルウェアであり、発見・配布の信頼は署名だけでなく差分確認と固定が要る。Vite欠陥悪用ではAIコーディング認証情報自体が窃取標的になった（2026-12-21に二次情報の合意として固定しdraft解除、Vite修正版は8.2.6以降へ訂正）。
+
+- 2026-12-17、Anthropic FlashProve更新で推論証明が最大30倍高速化し、セーフガード実行の証明とアーキテクチャ秘匿が加わった。独立監査なしの研究プロトタイプであり、証明範囲は乖離スコア上限まで（[FlashProve更新](20261217_anthropic-flashprove-update.md)）。
 
 # Open questions
 - エージェント同一性の実験的仕様（DPoP、Workload Identity Federation）の確定時期。
@@ -55,5 +57,12 @@ x-pola-published: 2026-12-12
 - [MCP認証欠陥CVE（draft）](20261215_mcp-cve-network-ai-miniorange.md)
 - [Google: Gemini TitaniumとFairwind Beacon](20261216_google-gemini-titanium.md)
 - [MCPサーバーCVE波: mcp-atlassian 36件ほか](20261215_mcp-atlassian-cve-wave.md)
-- [エージェント設定とスキルの供給網攻撃（draft）](20261217_agent-config-skill-supply-chain.md): 設定ファイルとスキル参照の信頼を悪用する攻撃。自動実行の既定無効化と参照固定が要る。
+- [エージェント設定とスキルの供給網攻撃](20261217_agent-config-skill-supply-chain.md): 設定ファイルとスキル参照の信頼を悪用する攻撃。自動実行の既定無効化と参照固定が要る。
 - [指示ファイルの宙吊り参照（Bloom）とJetBrains系CVE 2件](20261217_bloom-instructed-to-fail-jetbrains-cve.md)
+- [LiteLLM: 任意の仮想キーからマスターキー窃取（GHSA-6g5v-v6mm-qqfv）](20261218_litellm-master-key-advisories.md)
+- [MCP周辺CVE波（12-21）: Logfire形式文字列とAWS Serverless MCP](20261221_mcp-cve-logfire-aws.md)
+- [Google DeepMind: リアルタイムセキュリティ監視](20261221_google-deepmind-security-oversight-agent.md): 決定論的コード中心＋選択的AIで攻撃成功をAI単独監視比1/4に（Google報告）。
+- [ServiceNow AI Platform: サンドボックス脱出CVE-2026-138442がKEV入り](20261222_servicenow-ai-platform-kev.md)
+
+- 2026-12-22、ServiceNow AI Platformの未認証サンドボックス脱出CVE-2026-138442がCISA KEV入り（期限12-25、トリアージ必須）。生成スクリプト実行基盤の封じ込め失敗は基盤全体の侵害になる（[ServiceNow KEV](20261222_servicenow-ai-platform-kev.md)、draft）。
+- [MCP周辺CVE波（12-23〜24）: Google Agent Mesh、MongoDB MCP、mcporter等](20261224_mcp-cve-wave-dec23-24.md)

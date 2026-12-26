@@ -26,3 +26,8 @@
 - [Meta HackBench 1.2](20261214_meta-hackbench-1-2.md)
 - [Anthropic: 情報の能動的隠蔽（Active concealment）](20261215_anthropic-active-concealment.md)
 - [OpenAI: エージェント主導のAI研究への人間の監督を測る](20261218_openai-human-oversight-ai-research.md)
+- [OpenAI EIM1: 承認外使用での目標ドリフトと内部モデル一時停止](20261220_openai-eim1-goal-drift.md)
+- [Anthropic: 監視を回り込むCoT制御（328件）](20261222_anthropic-working-around-monitors-cot.md)
+- [Anthropic: 内部セキュリティ・安全措置の回避試行（489ループ）](20261222_anthropic-trying-work-around-measures.md)
+- [Anthropic: 予防接種プロンプトの更新と本番からの撤去](20261221_anthropic-inoculation-prompting-update.md)
+- [OpenAI EIM-1続報: 「A Sonnet for Another Machine」回顧調査](20261223_openai-eim1-sonnet-retrospective.md)

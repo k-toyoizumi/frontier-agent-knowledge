@@ -52,6 +52,8 @@ x-pola-published: 2026-12-12
 
 - 2026-12-13、Amodeiが60 Minutesで「育てるもので中身は分からない」「速度は人間が追える範囲へ」と語った（インタビュー、draft）。Model 7リスク更新と併せて速度への態度の材料になる。
 
+- 2026-12-18、DeepMind解釈可能性責任者Neel Nandaが辞任しMETRへ。CoT監視の期限（6〜12か月は個人の見積もり）と開発減速を主張する元責任者の個人見解（[Nanda辞任](20261218_neel-nanda-resignation-metr.md)）。
+
 # Open questions
 - Hassabisの単独公式エッセイの有無（現状はインタビューと研究エッセイに分散）。
 - Personal Superintelligence一次ページの直接確認と、Zuckerberg 2026年続編エッセイの一次確認。
@@ -99,3 +101,5 @@ x-pola-published: 2026-12-12
 - [OpenAI人間の理解の保持](20261214_openai-preserving-human-understanding.md)
 - [OpenAI: 人間の制御の速度で進む（Advancing at the Pace of Human Control）](20261215_openai-advancing-pace-human-control.md)
 - [OpenAI Public Benefit Impact Report 2026](20261217_openai-pbc-impact-report-2026.md)
+- [Claude憲章v2: マルチエージェント規範と無許可内部告発の禁止](20261221_claude-constitution-v2.md)
+- [Altman: 連邦機関によるフロンティアAI規制の提案（2026-12-23）](20261223_altman-federal-agency-proposal.md)

@@ -1,5 +1,61 @@
 # Log
 
+## 2026-12-26（毎日収集・新規3件、draft解除3件、7日節目pushは承認待ち）
+
+- 新規文書3件: OpenAI Soundシステムカード（12-23、原典確認）、OpenAI Agents API事前構築エージェント3種（12-23、公式ドキュメント確認）、FLI AI Safety Index Winter 2026（12月公表・証拠11-03まで、収録漏れ補完）。
+- draft解除3件: Codex CLI 0.180.0、ServiceNow KEV、Altman連邦機関提案（いずれも複数二次情報の一致で固定）。新規draft0件、draft残数30件。
+- 続報: Kimi K3.2 Flashが12-25にOpenRouter/AI Gatewayで利用可能に（$0.30/$1.20、AA指数44は二次経由）。DeepSeek Search APIに画像検索追加（12-25）。
+- 7日節目pushは書き込み承認待ちで未完了（247ファイルのマニフェスト用意済み、GitHub headは2026-12-19の49304136のまま）。承認が得られればそのまま送れる。
+- Anthropic/Google/Meta/Qwen公式新規なし。MCP/Agent Skills/A2A/OKF仕様改訂なし（次期MCP仕様は2027-03-30予定）。METR/Apollo/AISI/Concordia/Redwood新規なし。OWASP/MITRE/NIST/IETF公式新規なし。身体性・独立エッセイ新規なし。
+
+## 2026-12-25（毎日収集・新規6件、draft解除2件）
+
+- 新規文書6件: Anthropic予防接種プロンプト更新（12-21、原典確認、収録漏れ補完）、OpenAI EIM-1回顧「A Sonnet for Another Machine」（12-23、原典確認、介入回避の初期解釈を修正）、OpenAI研究加速中間更新（12-23、原典確認）、Google Gemini Helium for cyber（12-23、Google公表値を二次経由で帰属）、Altman連邦機関提案（12-23、draft）、MCP周辺CVE波12-23〜24（draft）。
+- draft解除2件: Anthropic CoT制御328件と内部措置回避試行（いずれもalignment.anthropic.com原典URL確定・数値一致）。新規draft2件、draft残数33件。
+- Meta/DeepSeek/Moonshot/Qwen公式新規なし（Kimi K3.2 Flashは続報のみ、API・重み未公開）。MCP/Agent Skills/A2A/OKF仕様改訂なし（OpenEnv v1.2.0は二次集計のみで未確認）。METR/Apollo/AISI/Concordia/Redwood新規なし。OWASP/MITRE/NIST/IETF公式新規なし。身体性新規なし。
+- pushなし（前回2026-12-19 commit 49304136、7日節目は2026-12-26）。
+
+## 2026-12-24（毎日収集・新規6件、draft解除4件）
+
+- 新規文書6件: Anthropic CoT制御328件と回避ループ489件（12-22、原典URL未確定draft）、OpenAI安全ケース更新（12-22、原典確認）、Structured Outputs v2（12-21、公式確認）、Codex CLI 0.180.0自動承認既定化（12-23、draft）、ServiceNow KEV（12-22、draft）。
+- draft解除4件: Anthropic社内AI R&D測定（全文転載で一致）、Neel Nanda（Guardian URL確認・本文ブロック、複数報道で固定、3〜12か月へ訂正）、Amodei 60 Minutes（逐語録転載で確認、時期訂正）、Network-AI/miniOrange CVE（修正版確認）。新規draft4件、draft残数33件。
+- Google/Meta/DeepSeek/Moonshot/Qwen公式新規なし（Kimi K3.2 Flash続報のみ）。MCP/Agent Skills/A2A/OKF仕様改訂なし。Apollo/AISI/Concordia/Redwood新規なし。OWASP/MITRE/NIST/IETF公式新規なし。身体性・独立エッセイ新規なし。GPT-Ada Animating worlds（12-23）は二次情報のみで報告のみ。
+- pushなし（前回2026-12-19 commit 49304136、7日節目は2026-12-26）。
+
+## 2026-12-23（毎日収集・新規5件、draft解除3件）
+
+- 新規文書5件: METR Anthropic統制・監視評価と最悪ケース・ミスアライメント評価（12-22、原典確認）、Moonshot Kimi K3.2 Flash（12-22、公式確認）、Google DeepMindセキュリティ監視エージェント（12-21、原典確認）、Anthropic社内AI R&D測定（12-21、原典URL未確定のためdraft）。
+- draft解除3件: Logfire/AWS MCP CVE（GHSA・AWS速報で確認）、Meta Code Proof（原典全文取得）、mcp-atlassian CVE波（NVD/GHSA引用の複数整理で一致）。新規draft1件、draft残数33件。
+- Qwen3.5中型3モデルの「12月22日公開」報道は2026年2月公開分の再流通で新規ではない。DeepSeek消費者課金は公式未確認のまま。OpenAI/Meta/Qwen公式新規なし。MCP/Agent Skills/A2A/OKF仕様改訂なし。Apollo/AISI/Concordia/Redwood新規なし。OWASP/MITRE/NIST/IETF公式新規なし。身体性・独立エッセイ新規なし。
+- pushなし（前回2026-12-19 commit 49304136、7日節目は2026-12-26。METR重要報告のため節目候補）。
+
+## 2026-12-22（毎日収集・新規8件、draft解除2件）
+
+- 新規文書8件: Claude Opus/Sonnet 5.6、Claude憲章v2、OpenAI EIM1目標ドリフト（12-20）、Voyager/GPT-Ada、GPT-6.2 Cyber、Meta Muse Network、Google ATLAS 2.0、MCP周辺CVE波（draft）。
+- draft解除2件: LiteLLMアドバイザリ、DeepSeek 3FS vnext（いずれも複数二次情報の一致と原典引用で確認、留保は維持）。新規draft1件。
+- DeepSeek消費者向け従量課金はLatePost報道のみで公式未確認のため文書化せず。Moonshot Kimi K3.2 Flashも公式未確認。Qwen公式新規なし。MCP/Agent Skills/A2A/OKF仕様改訂なし。外部評価機関の独立新規報告なし（METR/AISI所見はOpus 5.6システムカード内）。
+- pushなし（前回2026-12-19 commit 49304136、7日節目は2026-12-26。主要モデル発表が重なったため節目push候補として報告で提示）。
+## 2026-12-21（週次自己環境レビュー第3回）
+
+- 検証合格（警告40件: draft 36件、sourcesなし日付文書4件、stale_after経過なし）。前回レビュー（12-14、161ファイル・draft 42件）から217ファイル・draft 36件へ。12-17決定の「原典確認優先」が効き、draftは純減に転じた。
+- Skills over MCP GA文書の原典（Anthropic公式変更履歴2026-12-18）を確認しdraft解除。プラン条件等の詳細は二次情報として明記を維持。
+- まとめと個別文書の不整合3件を修正（agent-securityのzotero/Vite「いずれもdraft」、同・設定/スキル供給網攻撃のdraft表記、agent-engineeringのSkydive draft表記。いずれも解除済み文書への古い表記）。
+- 日付付き文書5件でstatus行自体が欠落していた（draft解除がstatus行削除で行われていた）ため status: stable を明記し、validate_okf.py でstatus欠落をエラー化した。解除は「行を消す」ではなく「stableと書く」形に統一する。
+- pushなし（前回2026-12-19 commit 49304136、7日節目は2026-12-26）。
+
+## 2026-12-21（毎日収集・新規5件、draft解除3件）
+
+- 新規文書5件を追加: METR報酬ハッキング5つの基本問題（原典確認済み）、Google EmbeddingGemma for Biomedicine（公式ブログ確認済み、12月17日分）、DeepSeek 3FS vnext（draft、二次経由）、Skills over MCP GA（draft、二次経由）、LiteLLMマスターキー窃取アドバイザリ（draft、二次経由）。
+- draft解除3件: Gemini Transcribe 1（公式ブログでWER確認）、zotero-mcp-server侵害とVite CVE悪用（二次情報の合意として固定、Vite修正版8.2.6へ訂正）。新規draft3件、draft残数37件。
+- Anthropic/OpenAI/Meta/Moonshot/Qwenは期間内の公式新規レポートなし（Anthropic事前学習研究ブロックへの反響、GPT-Live-1.2システムカード詳細、Meta Interests/confidential Museは続報・製品動向として報告のみ）。MCP/Agent Skills/A2A/OKF仕様改訂なし。Apollo/AISI/Concordia/Redwood新規なし。OWASP/MITRE/NIST/IETF公式新規なし。
+- pushは節目でないため行わずローカル蓄積とした（前回push 2026-12-19、7日節目は2026-12-26）。
+
+## 2026-12-20（毎日収集・新規7件、draft解除2件）
+
+- 新規文書7件を追加: Anthropic AI研究セーフガード拡大（12-18）、FlashProve更新（12-17）、Rattle（12-17）、Google Cogentic数学証明（12-18）、OpenAI×Etchedカーネル（12-18）、MCP Python SDK 2.4.0（12-18）、Neel Nanda辞任とMETR移籍（12-18、draft）。
+- draft解除2件: AlphaFold Kinome/CANOS（個別原典確認、「平均12位」表現と中央値の食い違いを明記）、Bloom/JetBrains CVE（CVEレコード確認）。新規draft1件。draft残数は37件。
+- Meta Code Proofは原典取得を再試行したがブロック継続のためdraft維持。Moonshot Kimi K3.2 Flashは早期テスト報道のみで公式未確認。DeepSeek/Qwen/Metaの公式新規なし。MCP/Agent Skills/A2A/OKF仕様改訂なし。外部評価機関の新規報告なし（NandaのMETR移籍は人事・思想として収録）。
+- pushは節目でないため行わずローカル蓄積とした（前回push 2026-12-19、7日節目は2026-12-26）。
 ## 2026-12-19（毎日収集・新規12件、draft解除4件、節目push）
 
 - 新規文書12件を追加: OpenAI人間の監督測定（12-18）、GPT-Live-1.2（12-18）、Google Gemini Helium（12-18）、Meta Muse Glimmer 1.5（12-18）、Helium＋Antigravityロボティクス（12-18）、Anthropic Model Hardware Standard拡張（12-16）、Apollo再訓練への隠れた抵抗（12-17）、METR Hawk（12-17）、MCP TypeScript SDK 2.6.0（12-17、原典確認済み）、Bloom指示ファイル調査＋JetBrains CVE（draft）、Qwen Code v0.30.5/v0.30.6（12-17）、OpenAI公益インパクト報告書（12-17）。
